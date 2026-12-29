@@ -364,53 +364,48 @@ p,li{orphans:3;widows:3}
   a{color:#000;text-decoration:none}
 }
 
-/* ===== حالة التحميل (skeleton) ===== */
-#skel{position:fixed;inset:0;z-index:9999;background:#1b1b1b;display:flex;flex-direction:column;gap:14px;padding:18px;overflow:hidden;transition:opacity .45s ease}
+/* ===== حالة التحميل: هيكل على قد عناصر الصفحة نفسها ===== */
+#skel{position:fixed;inset:0;z-index:9999;background:#0e3b44;display:flex;flex-direction:column;gap:14px;padding:0 56px 24px;overflow:hidden;transition:opacity .45s ease}
 #skel.is-hidden{opacity:0;pointer-events:none}
-.skel-row{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.skel-block{background:#6f6f6f;border-radius:8px;height:26px}
-.skel-card{background:#2b2b2b;border-radius:10px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:150px}
-.skel-line{background:#6f6f6f;border-radius:6px;height:12px}
-.skel-head{display:flex;align-items:center;justify-content:flex-start;gap:10px}
-.skel-avatar{width:34px;height:34px;border-radius:50%;background:#6f6f6f;flex:0 0 auto}
-.skel-search{background:#2b2b2b;border-radius:12px;padding:12px;display:flex;align-items:center;gap:10px}
-.skel-tabs .skel-line{height:10px}
-.skel-pill{flex:1;height:26px;border-radius:14px;background:#6f6f6f}
-.skel-tabs{display:flex;justify-content:space-between;padding:2px 6px 10px}
-.skel-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto}
-.skel-dots{display:flex;gap:10px}
-.skel-dot{width:34px;height:12px;border-radius:6px;background:#6f6f6f}
+.skel-topbar{background:#0b323a;margin:0 -56px;padding:10px 56px;display:flex;justify-content:space-between;align-items:center}
+.skel-line{background:rgba(255,255,255,.28);border-radius:6px;height:12px}
+.skel-hero{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0 6px}
+.skel-hero-text{display:flex;flex-direction:column;gap:12px;flex:1}
+.skel-logo{width:64px;height:64px;border-radius:18px;background:rgba(237,174,73,.55);flex:0 0 64px}
+.skel-note{height:64px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.16)}
+.skel-tabs{display:flex;gap:16px;background:#fff;border-radius:10px;padding:14px;justify-content:space-between}
+.skel-tabs .skel-line{background:#c9d8dc}
+.skel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.skel-card{background:#fff;border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;min-height:120px}
+.skel-card .skel-line{background:#d5e2e5}
+@media (max-width:820px){#skel{padding:0 28px 20px}.skel-topbar{margin:0 -28px;padding:10px 28px}.skel-grid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion: reduce){#skel{transition:none}}
 
 </style>
 </head>
 <body>
 <div id="skel" aria-hidden="true">
-  <div class="skel-row">
-    <div class="skel-block" style="width:190px"></div>
-    <div class="skel-block" style="width:120px;height:34px"></div>
+  <div class="skel-topbar"><div class="skel-line" style="width:180px"></div><div class="skel-line" style="width:320px"></div></div>
+  <div class="skel-hero">
+    <div class="skel-hero-text">
+      <div class="skel-line" style="width:60%;height:22px"></div>
+      <div class="skel-line" style="width:42%;height:14px"></div>
+    </div>
+    <div class="skel-logo"></div>
   </div>
-  <div class="skel-search">
-    <div class="skel-avatar" style="width:26px;height:26px"></div>
-    <div class="skel-pill"></div>
-  </div>
+  <div class="skel-note"></div>
   <div class="skel-tabs">
-    <div class="skel-line" style="width:130px"></div>
-    <div class="skel-line" style="width:120px"></div>
-    <div class="skel-line" style="width:140px"></div>
+    <div class="skel-line" style="width:88px"></div>
+    <div class="skel-line" style="width:70px"></div>
+    <div class="skel-line" style="width:96px"></div>
+    <div class="skel-line" style="width:64px"></div>
+    <div class="skel-line" style="width:80px"></div>
+    <div class="skel-line" style="width:74px"></div>
   </div>
-  <div class="skel-card">
-    <div class="skel-head"><div class="skel-avatar"></div><div class="skel-line" style="width:70px"></div><div class="skel-line" style="width:90px"></div></div>
-    <div class="skel-line" style="width:100%"></div>
-    <div class="skel-line" style="width:88%"></div>
-    <div class="skel-line" style="width:64%"></div>
-    <div class="skel-foot"><div class="skel-dots"><div class="skel-dot"></div><div class="skel-dot"></div><div class="skel-dot"></div></div><div class="skel-line" style="width:60px"></div></div>
-  </div>
-  <div class="skel-card">
-    <div class="skel-head"><div class="skel-avatar"></div><div class="skel-line" style="width:80px"></div><div class="skel-line" style="width:70px"></div></div>
-    <div class="skel-line" style="width:96%"></div>
-    <div class="skel-line" style="width:74%"></div>
-    <div class="skel-foot"><div class="skel-dots"><div class="skel-dot"></div><div class="skel-dot"></div><div class="skel-dot"></div></div><div class="skel-line" style="width:60px"></div></div>
+  <div class="skel-grid">
+    <div class="skel-card"><div class="skel-line" style="width:40%;height:16px"></div><div class="skel-line" style="width:100%"></div><div class="skel-line" style="width:92%"></div><div class="skel-line" style="width:70%"></div></div>
+    <div class="skel-card"><div class="skel-line" style="width:46%;height:16px"></div><div class="skel-line" style="width:100%"></div><div class="skel-line" style="width:86%"></div><div class="skel-line" style="width:64%"></div></div>
+    <div class="skel-card"><div class="skel-line" style="width:38%;height:16px"></div><div class="skel-line" style="width:100%"></div><div class="skel-line" style="width:90%"></div><div class="skel-line" style="width:58%"></div></div>
   </div>
 </div>
 <div class="topbar">
