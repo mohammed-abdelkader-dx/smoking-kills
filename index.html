@@ -3,161 +3,2946 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="موقع جماعة مناهضة التدخين والمخدرات - مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين بقنا - مسابقة جماعة مناهضة التدخين والمخدرات النموذجية">
+<meta name="theme-color" content="#0f5132">
 <title>جماعة مناهضة التدخين والمخدرات — مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين بقنا</title>
 <style>
-*{box-sizing:border-box;font-family:'Segoe UI',Tahoma,Arial,sans-serif}
-body{margin:0;background:#eef6f1;color:#17352a}
-header{background:linear-gradient(135deg,#0b6e4f,#12805c 55%,#f2b705);color:#fff;padding:28px 18px;text-align:center}
-header h1{margin:0 0 8px;font-size:30px}
-header p{margin:4px 0;font-size:17px}
-nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;background:#0a4d36;padding:12px;position:sticky;top:0}
-nav button{background:#fff;color:#0a4d36;border:0;border-radius:22px;padding:9px 16px;font-size:15px;font-weight:700;cursor:pointer}
-nav button.active{background:#f2b705;color:#17352a}
-main{max-width:980px;margin:22px auto;padding:0 16px 30px}
-section{display:none;background:#fff;border-radius:16px;padding:24px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
-section.active{display:block}
-h2{color:#0b6e4f;margin-top:0;font-size:25px}
-h3{color:#b8860b}
-li{margin:8px 0;line-height:1.9;font-size:17px}
-p{line-height:1.95;font-size:17px}
-.card{background:#eef6f1;border-right:6px solid #0b6e4f;border-radius:10px;padding:14px 18px;margin:14px 0}
-.warn{border-right-color:#c0392b;background:#fdf0ee}
-.num{font-size:26px;font-weight:800;color:#0b6e4f;direction:ltr;display:inline-block}
-footer{background:#0a4d36;color:#fff;text-align:center;padding:20px;line-height:1.9}
+:root{
+  --green-900:#0b3d2c;
+  --green-800:#0f5132;
+  --green-700:#146c43;
+  --green-600:#198754;
+  --green-500:#20a06a;
+  --green-100:#d1e7dd;
+  --green-050:#eef7f2;
+  --red-900:#7f1d1d;
+  --red-700:#b02a37;
+  --red-100:#f8d7da;
+  --amber-700:#997404;
+  --amber-100:#fff3cd;
+  --ink:#1b1f23;
+  --ink-soft:#3f4a52;
+  --muted:#6b7a83;
+  --line:#dbe4e8;
+  --paper:#ffffff;
+  --paper-alt:#f6f9f8;
+  --shadow-sm:0 1px 2px rgba(16,24,40,.06),0 1px 3px rgba(16,24,40,.1);
+  --shadow-md:0 4px 12px rgba(16,24,40,.08);
+  --shadow-lg:0 12px 32px rgba(16,24,40,.12);
+  --radius-sm:8px;
+  --radius:14px;
+  --radius-lg:22px;
+  --max:1180px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  padding:0;
+  font-family:"Segoe UI","Tahoma","Cairo","Noto Naskh Arabic",system-ui,sans-serif;
+  background:var(--paper-alt);
+  color:var(--ink);
+  line-height:1.9;
+  font-size:17px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto}
+a{color:var(--green-700);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.5;margin:0 0 .6rem 0}
+h1{font-size:2.1rem}
+h2{font-size:1.55rem;color:var(--green-800)}
+h3{font-size:1.2rem;color:var(--green-700)}
+h4{font-size:1.05rem;color:var(--ink)}
+p{margin:0 0 1rem 0}
+ul,ol{margin:0 0 1rem 0;padding-inline-start:1.4rem}
+li{margin-bottom:.4rem}
+strong{color:var(--green-900)}
+small{font-size:.85rem;color:var(--muted)}
+
+/* ===== شريط علوي ===== */
+.topbar{
+  background:var(--green-900);
+  color:#eaf5ef;
+  font-size:.85rem;
+  padding:.45rem 0;
+}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar a{color:#eaf5ef}
+
+/* ===== الحاوية ===== */
+.wrap{
+  max-width:var(--max);
+  margin-inline:auto;
+  padding-inline:1.1rem;
+}
+
+/* ===== الترويسة ===== */
+.site-header{
+  background:linear-gradient(160deg,var(--green-800),var(--green-600));
+  color:#fff;
+  padding:2.2rem 0 2.6rem 0;
+  position:relative;
+  overflow:hidden;
+}
+.site-header::after{
+  content:"";
+  position:absolute;
+  inset:auto -10% -60% -10%;
+  height:70%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.14),transparent);
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  flex-wrap:wrap;
+  position:relative;
+  z-index:1;
+}
+.brand-mark{
+  width:64px;height:64px;flex:0 0 64px;
+  border-radius:18px;
+  background:rgba(255,255,255,.16);
+  border:1px solid rgba(255,255,255,.35);
+  display:grid;place-items:center;
+  font-size:1.7rem;font-weight:700;
+}
+.brand-text h1{margin:0;font-size:1.7rem}
+.brand-text .sub{opacity:.92;font-size:.98rem;margin-top:.25rem}
+.header-note{
+  margin-top:1.4rem;
+  background:rgba(0,0,0,.18);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);
+  padding:1rem 1.1rem;
+  position:relative;z-index:1;
+  font-size:.98rem;
+}
+
+/* ===== شريط التبويبات ===== */
+.tabs-bar{
+  position:sticky;
+  top:0;
+  z-index:50;
+  background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--line);
+  box-shadow:var(--shadow-sm);
+  backdrop-filter:blur(6px);
+}
+.tabs-scroll{
+  display:flex;
+  gap:.35rem;
+  overflow-x:auto;
+  padding:.5rem 0;
+  scrollbar-width:thin;
+}
+.tabs-scroll::-webkit-scrollbar{height:6px}
+.tabs-scroll::-webkit-scrollbar-thumb{background:var(--green-100);border-radius:99px}
+.tab-btn{
+  flex:0 0 auto;
+  border:1px solid transparent;
+  background:transparent;
+  color:var(--ink-soft);
+  font:inherit;
+  font-size:.95rem;
+  padding:.55rem 1rem;
+  border-radius:999px;
+  cursor:pointer;
+  white-space:nowrap;
+  transition:background .18s,color .18s,border-color .18s;
+}
+.tab-btn:hover{background:var(--green-050);color:var(--green-800)}
+.tab-btn[aria-selected="true"]{
+  background:var(--green-700);
+  border-color:var(--green-700);
+  color:#fff;
+  font-weight:600;
+}
+
+/* ===== الأقسام ===== */
+.panel{display:none;padding:2rem 0 3rem 0}
+.panel.is-active{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.section-head{
+  display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;
+  margin-bottom:1.2rem;
+}
+.section-head .kicker{
+  background:var(--green-100);
+  color:var(--green-800);
+  border-radius:999px;
+  padding:.2rem .8rem;
+  font-size:.8rem;
+  font-weight:700;
+}
+.section-head h2{margin:0}
+
+.card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.3rem 1.4rem;
+  box-shadow:var(--shadow-sm);
+  margin-bottom:1.2rem;
+}
+.card.soft{background:var(--green-050);border-color:#cfe8db}
+.card.warn{background:#fff8f8;border-color:var(--red-100)}
+.card.note{background:var(--amber-100);border-color:#f1e2b5}
+
+.grid{display:grid;gap:1.1rem}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.grid.three{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.grid.four{grid-template-columns:repeat(auto-fit,minmax(190px,1fr))}
+
+.stat{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;gap:.35rem;
+}
+.stat .num{font-size:1.5rem;font-weight:800;color:var(--green-700);line-height:1.3}
+.stat .lbl{font-size:.95rem;color:var(--ink-soft)}
+.stat .src{font-size:.78rem;color:var(--muted)}
+
+.pill{
+  display:inline-block;
+  background:var(--green-050);
+  border:1px solid #cfe8db;
+  color:var(--green-800);
+  border-radius:999px;
+  padding:.15rem .7rem;
+  font-size:.8rem;
+  margin-inline-end:.35rem;
+  margin-bottom:.35rem;
+}
+.pill.red{background:#fff5f5;border-color:var(--red-100);color:var(--red-900)}
+.pill.amber{background:var(--amber-100);border-color:#f1e2b5;color:var(--amber-700)}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  margin-bottom:1.2rem;
+  font-size:.96rem;
+}
+caption{caption-side:top;text-align:start;font-weight:700;color:var(--green-800);padding:.6rem .2rem}
+th,td{padding:.7rem .8rem;border-bottom:1px solid var(--line);vertical-align:top;text-align:start}
+thead th{background:var(--green-800);color:#fff;font-weight:700}
+tbody tr:nth-child(even){background:#fbfdfc}
+tbody tr:last-child td{border-bottom:none}
+
+.accordion{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--paper);margin-bottom:1.2rem}
+.acc-item + .acc-item{border-top:1px solid var(--line)}
+.acc-btn{
+  width:100%;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:transparent;border:0;
+  font:inherit;font-weight:600;color:var(--ink);
+  padding:.95rem 1.1rem;cursor:pointer;text-align:start;
+}
+.acc-btn:hover{background:var(--green-050)}
+.acc-btn .chev{transition:transform .2s;color:var(--green-700);font-weight:800}
+.acc-btn[aria-expanded="true"] .chev{transform:rotate(180deg)}
+.acc-panel{display:none;padding:0 1.1rem 1rem 1.1rem;color:var(--ink-soft)}
+.acc-panel.is-open{display:block}
+
+.hotline{
+  display:flex;align-items:center;gap:.9rem;
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:.9rem 1rem;
+  box-shadow:var(--shadow-sm);
+}
+.hotline .digits{
+  font-size:1.35rem;font-weight:800;color:var(--red-700);
+  direction:ltr;unicode-bidi:embed;letter-spacing:.02em;
+}
+.hotline .meta{font-size:.9rem;color:var(--ink-soft)}
+
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{
+  position:relative;
+  padding-inline-start:2.2rem;
+  padding-bottom:1.1rem;
+  border-inline-start:2px solid var(--green-100);
+  margin-inline-start:.6rem;
+}
+.timeline li:last-child{border-inline-start-color:transparent;padding-bottom:0}
+.timeline li::before{
+  content:counter(step);
+  counter-increment:step;
+  position:absolute;inset-inline-start:-1.05rem;top:0;
+  width:2rem;height:2rem;border-radius:50%;
+  background:var(--green-700);color:#fff;
+  display:grid;place-items:center;font-size:.9rem;font-weight:700;
+}
+.timeline{counter-reset:step}
+
+.checklist{list-style:none;padding:0;margin:0}
+.checklist li{position:relative;padding-inline-start:1.9rem;margin-bottom:.6rem}
+.checklist li::before{
+  content:"✔";
+  position:absolute;inset-inline-start:0;top:0;
+  color:var(--green-600);font-weight:800;
+}
+.checklist.cross li::before{content:"✖";color:var(--red-700)}
+
+.site-footer{
+  background:var(--green-900);
+  color:#dcefe4;
+  padding:2rem 0;
+  margin-top:2rem;
+  font-size:.92rem;
+}
+.site-footer a{color:#c8e8d8}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.site-footer h4{color:#fff;margin-bottom:.5rem}
+
+.src-list{font-size:.9rem;color:var(--ink-soft)}
+.src-list li{margin-bottom:.5rem;word-break:break-word}
+
+.badge-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem}
+.badge{
+  font-size:.78rem;font-weight:700;
+  border-radius:6px;padding:.18rem .55rem;
+  background:var(--green-100);color:var(--green-800);
+}
+.badge.red{background:var(--red-100);color:var(--red-900)}
+.badge.amber{background:var(--amber-100);color:var(--amber-700)}
+
+.quote{
+  border-inline-start:5px solid var(--green-600);
+  background:var(--green-050);
+  padding:1rem 1.2rem;
+  border-radius:0 var(--radius) var(--radius) 0;
+  font-size:1.02rem;
+  color:var(--ink-soft);
+}
+
+.split{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+
+.print-only{display:none}
+
+@media (max-width:640px){
+  body{font-size:16px}
+  h1{font-size:1.45rem}
+  h2{font-size:1.25rem}
+  .brand-mark{width:54px;height:54px;flex-basis:54px;font-size:1.4rem}
+  .site-header{padding:1.6rem 0 2rem 0}
+  .card{padding:1rem 1rem}
+  th,td{padding:.55rem .5rem;font-size:.9rem}
+}
+
+@media print{
+  .tabs-bar,.topbar,.site-header .header-note{display:none}
+  .panel{display:block !important;page-break-before:always}
+  body{background:#fff;font-size:12pt}
+  .card,table,.accordion{box-shadow:none}
+  .acc-panel{display:block !important}
+  a{color:#000;text-decoration:none}
+}
 </style>
 </head>
 <body>
-<header>
-<h1>جماعة مناهضة التدخين والمخدرات</h1>
-<p>مسابقة جماعة مناهضة التدخين والمخدرات النموذجية للمرحلة الثانوية</p>
-<p>مديرية التربية والتعليم بقنا — إدارة قنا التعليمية — توجيه التربية الاجتماعية</p>
-<p><strong>مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين بقنا</strong></p>
-<p>إعداد الطالبين: محمد عبدالقادر عبدالسلام عيد 1 / 8 — مصطفي سالم علم الدين السيد 1 / 10</p>
-<p>تحت إشراف الأخصائي الاجتماعي: أ / عزيزة عباس</p>
-<p>توعية موجهة إلى الطلاب والمعلمين، وبالأخص طلاب المرحلة الثانوية</p>
+<div class="topbar">
+  <div class="wrap">
+    <span>مسابقة جماعة مناهضة التدخين والمخدرات النموذجية — مديرية التربية والتعليم بقنا — توجيه عام التربية الاجتماعية</span>
+    <span>العام الدراسي ٢٠٢٦ / ٢٠٢٧</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark" aria-hidden="true">ت</div>
+      <div class="brand-text">
+        <h1>جماعة مناهضة التدخين والمخدرات</h1>
+        <div class="sub">مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين — إدارة قنا التعليمية</div>
+      </div>
+    </div>
+    <div class="header-note">
+      موقع تعريفي بمشروع الجماعة: التوعية بمخاطر التدخين والمخدرات وطرق الوقاية منها، والأنشطة التي نفذتها الجماعة داخل المدرسة وخارجها، ووسائل التواصل الرسمية لطلب المساعدة أو الإبلاغ.
+    </div>
+  </div>
 </header>
-<nav>
-<button class="active" onclick="show(0,this)">الرئيسية</button>
-<button onclick="show(1,this)">مخاطر التدخين</button>
-<button onclick="show(2,this)">مخاطر المخدرات</button>
-<button onclick="show(3,this)">أنواع الإدمان</button>
-<button onclick="show(4,this)">طرق الوقاية</button>
-<button onclick="show(5,this)">طرق العلاج</button>
-<button onclick="show(6,this)">التواصل والتبليغ</button>
-<button onclick="show(7,this)">أنشطة الجماعة</button>
+<nav class="tabs-bar" aria-label="أقسام الموقع">
+  <div class="wrap">
+    <div class="tabs-scroll" role="tablist">
+      <button class="tab-btn" role="tab" id="tab-overview" aria-controls="panel-overview" data-tab="overview" aria-selected="true">نظرة عامة</button>
+      <button class="tab-btn" role="tab" id="tab-smoking" aria-controls="panel-smoking" data-tab="smoking" aria-selected="false">التدخين</button>
+      <button class="tab-btn" role="tab" id="tab-drugs" aria-controls="panel-drugs" data-tab="drugs" aria-selected="false">المخدرات</button>
+      <button class="tab-btn" role="tab" id="tab-signs" aria-controls="panel-signs" data-tab="signs" aria-selected="false">العلامات والأعراض</button>
+      <button class="tab-btn" role="tab" id="tab-effects" aria-controls="panel-effects" data-tab="effects" aria-selected="false">الآثار</button>
+      <button class="tab-btn" role="tab" id="tab-body" aria-controls="panel-body" data-tab="body" aria-selected="false">أثر التبغ على الجسم</button>
+      <button class="tab-btn" role="tab" id="tab-prevention" aria-controls="panel-prevention" data-tab="prevention" aria-selected="false">الوقاية</button>
+      <button class="tab-btn" role="tab" id="tab-roles" aria-controls="panel-roles" data-tab="roles" aria-selected="false">الأدوار</button>
+      <button class="tab-btn" role="tab" id="tab-family" aria-controls="panel-family" data-tab="family" aria-selected="false">دليل الأسرة</button>
+      <button class="tab-btn" role="tab" id="tab-teacher" aria-controls="panel-teacher" data-tab="teacher" aria-selected="false">دليل المعلم</button>
+      <button class="tab-btn" role="tab" id="tab-treatment" aria-controls="panel-treatment" data-tab="treatment" aria-selected="false">العلاج</button>
+      <button class="tab-btn" role="tab" id="tab-hotlines" aria-controls="panel-hotlines" data-tab="hotlines" aria-selected="false">أرقام رسمية</button>
+      <button class="tab-btn" role="tab" id="tab-myths" aria-controls="panel-myths" data-tab="myths" aria-selected="false">شائعة وحقيقتها</button>
+      <button class="tab-btn" role="tab" id="tab-glossary" aria-controls="panel-glossary" data-tab="glossary" aria-selected="false">المصطلحات</button>
+      <button class="tab-btn" role="tab" id="tab-faq" aria-controls="panel-faq" data-tab="faq" aria-selected="false">أسئلة شائعة</button>
+      <button class="tab-btn" role="tab" id="tab-faq2" aria-controls="panel-faq2" data-tab="faq2" aria-selected="false">أسئلة إضافية</button>
+      <button class="tab-btn" role="tab" id="tab-plan" aria-controls="panel-plan" data-tab="plan" aria-selected="false">خطة الأنشطة</button>
+      <button class="tab-btn" role="tab" id="tab-activities" aria-controls="panel-activities" data-tab="activities" aria-selected="false">أنشطة الجماعة</button>
+      <button class="tab-btn" role="tab" id="tab-project" aria-controls="panel-project" data-tab="project" aria-selected="false">مسار المشروع</button>
+      <button class="tab-btn" role="tab" id="tab-student" aria-controls="panel-student" data-tab="student" aria-selected="false">دليل الطالب</button>
+      <button class="tab-btn" role="tab" id="tab-messages" aria-controls="panel-messages" data-tab="messages" aria-selected="false">رسائل توعوية</button>
+      <button class="tab-btn" role="tab" id="tab-emergency" aria-controls="panel-emergency" data-tab="emergency" aria-selected="false">حالة طارئة</button>
+      <button class="tab-btn" role="tab" id="tab-jury" aria-controls="panel-jury" data-tab="jury" aria-selected="false">أسئلة التحكيم</button>
+      <button class="tab-btn" role="tab" id="tab-encyclopedia" aria-controls="panel-encyclopedia" data-tab="encyclopedia" aria-selected="false">موسوعة الأسئلة</button>
+      <button class="tab-btn" role="tab" id="tab-stats" aria-controls="panel-stats" data-tab="stats" aria-selected="false">جدول الإحصاءات</button>
+      <button class="tab-btn" role="tab" id="tab-team" aria-controls="panel-team" data-tab="team" aria-selected="false">دليل الفريق</button>
+      <button class="tab-btn" role="tab" id="tab-sources" aria-controls="panel-sources" data-tab="sources" aria-selected="false">المصادر</button>
+    </div>
+  </div>
 </nav>
-<main>
-<section class="active">
-<h2>صحتك أمانة.. واختيارك يصنع مستقبلك</h2>
-<p>التدخين والمخدرات لا يدمران صحة الإنسان فقط، بل يهددان مستقبله الدراسي وعلاقاته بأسرته وأصدقائه، وقد يقودانه إلى مشكلات قانونية واجتماعية خطيرة. هدف جماعتنا أن نصل بالمعلومة الصحيحة إلى كل طالب قبل أن يقع في التجربة، وأن نشجع من وقع فيها على طلب المساعدة والعلاج دون خوف أو خجل، فالعلاج متاح مجانًا وفي سرية تامة.</p>
-<div class="card"><p><strong>رسالتنا:</strong> طالب واعٍ، ومدرسة خالية من التدخين والمخدرات، ومجتمع يحمي أبناءه بالعلم والوعي.</p></div>
-<p>تصفح التبويبات في الأعلى لتعرف مخاطر التدخين والمخدرات، وأنواع الإدمان، وطرق الوقاية والعلاج، وأرقام الجهات الرسمية للمساعدة والتبليغ، وأنشطة جماعتنا داخل المدرسة.</p>
+<main class="wrap">
+<section class="panel is-active" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+  <div class="section-head">
+    <span class="kicker">البداية</span>
+    <h2>لماذا هذه الجماعة؟</h2>
+  </div>
+  <div class="card">
+    <p>التدخين والإدمان ليسا «عادة شخصية» ولا «مسألة حرية فردية» فقط؛ هما مشكلة صحية واجتماعية تمس الأسرة والمدرسة والمجتمع كله. الطالب الذي يبدأ التدخين في سن المراهقة يتعرض لمادة شديدة الإدمان هي النيكوتين، ويكون احتمال استمراره في التدخين لسنوات أطول من احتمال من يبدأ في سن متأخرة. ولهذا فإن العمل الوقائي في المرحلة الثانوية هو أكثر ما ينفع، لأنها السن التي تتشكل فيها العادات وتُختبر فيها الشخصية.</p>
+    <p>جماعة مناهضة التدخين والمخدرات في مدرستنا تعمل على ثلاثة محاور: أن يعرف الطالب الحقيقة الكاملة عن المخاطر بلغة مفهومة، وأن يمتلك مهارات الرفض عندما يوضع تحت ضغط الأصدقاء، وأن يعرف إلى أين يذهب هو أو أسرته أو زميله إذا احتاج مساعدة أو أراد الإبلاغ عن ترويج للمواد الضارة.</p>
+  </div>
+  <div class="grid three">
+    <div class="card soft">
+      <span class="badge">المحور الأول</span>
+      <h3>المعرفة</h3>
+      <p>تعريف الطلاب بأنواع المواد الضارة وبآثارها الصحية والنفسية والاجتماعية والدراسية، بلا تهويل وبلا تهوين، وبالاستناد إلى مصادر رسمية.</p>
+    </div>
+    <div class="card soft">
+      <span class="badge">المحور الثاني</span>
+      <h3>المهارة</h3>
+      <p>تدريب الطالب على قول «لا» بثقة، وعلى تغيير مسار الضغط، وعلى اختيار الصحبة التي تحترم قراره، لأن المعرفة وحدها لا تكفي.</p>
+    </div>
+    <div class="card soft">
+      <span class="badge">المحور الثالث</span>
+      <h3>الطريق</h3>
+      <p>تعريف الطالب وأسرته بخطوط المساعدة الرسمية المجانية والسرية، وبطريق الإبلاغ الآمن عن بيع أو ترويج المواد المخدرة.</p>
+    </div>
+  </div>
+  <div class="section-head">
+    <span class="kicker">بأرقام رسمية</span>
+    <h2>حقائق موثقة عن التبغ</h2>
+  </div>
+  <div class="grid three">
+    <div class="stat">
+      <div class="num">أكثر من ٧ ملايين</div>
+      <div class="lbl">حالة وفاة سنويًا بسبب التبغ في العالم، منها أكثر من ١٫٦ مليون من غير المدخنين المعرضين للدخان غير المباشر.</div>
+      <div class="src">منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين، ٢٦ يونيو ٢٠٢٦</div>
+    </div>
+    <div class="stat">
+      <div class="num">١٫٢ مليار</div>
+      <div class="lbl">مستخدم للتبغ في العالم، يعيش نحو ٨٠٪ منهم في بلدان منخفضة ومتوسطة الدخل.</div>
+      <div class="src">منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</div>
+    </div>
+    <div class="stat">
+      <div class="num">أكثر من ٢٠</div>
+      <div class="lbl">نوعًا أو نوعًا فرعيًا من السرطان يرتبط استخدام التبغ بزيادة خطرها.</div>
+      <div class="src">منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</div>
+    </div>
+  </div>
+  <div class="card note">
+    <h3>قاعدة نبني عليها كل ما في هذا الموقع</h3>
+    <p>لا نضع في هذا الموقع رقمًا لا نستطيع نسبته إلى جهة رسمية. كل إحصائية مذكورة هنا مكتوب بجانبها مصدرها وتاريخه في قسم «المصادر». وإذا كانت المعلومة غير مؤكدة بدرجة كافية، نكتبها كوصف عام دون رقم.</p>
+  </div>
+  <div class="section-head">
+    <span class="kicker">هوية المشروع</span>
+    <h2>بيانات الجماعة والمشاركة</h2>
+  </div>
+  <table>
+    <caption>بيانات المشاركة في المسابقة</caption>
+    <thead><tr><th>البند</th><th>التفصيل</th></tr></thead>
+    <tbody>
+      <tr><td><strong>اسم المسابقة</strong></td><td>مسابقة جماعة مناهضة التدخين والمخدرات النموذجية</td></tr>
+      <tr><td><strong>الجهة المنظمة</strong></td><td>مديرية التربية والتعليم بقنا — إدارة الأنشطة التربوية — توجيه عام التربية الاجتماعية</td></tr>
+      <tr><td><strong>المدرسة</strong></td><td>مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين</td></tr>
+      <tr><td><strong>الإدارة التعليمية</strong></td><td>إدارة قنا التعليمية</td></tr>
+      <tr><td><strong>المرحلة</strong></td><td>المرحلة الثانوية</td></tr>
+      <tr><td><strong>فريق المدرسة</strong></td><td>محمد عبدالقادر عبدالسلام عيد — الصف الأول، الفصل الثامن / مصطفي سالم علم الدين السيد — الصف الأول، الفصل العاشر</td></tr>
+      <tr><td><strong>الإشراف</strong></td><td>الأخصائية الاجتماعية أ/ عزيزة عباس</td></tr>
+      <tr><td><strong>المشروع</strong></td><td>مشروع توعوي متكامل: بحث، ومطوية، وملصق وبطاقات، وعرض تقديمي، وموقع إلكتروني</td></tr>
+    </tbody>
+  </table>
+  <div class="card">
+    <h3>محتويات المشروع</h3>
+    <ul class="checklist">
+      <li>بحث مكتوب عن مخاطر التدخين والمخدرات وطرق الوقاية منها، معدّ للطباعة على ورق A4.</li>
+      <li>مطوية ثلاثية الطيات على ورق A4، بالوجه والظهر، في ستة أقسام تعريفية.</li>
+      <li>ملصق توعوي وبطاقات توعية قابلة للطباعة والتوزيع داخل الفصول.</li>
+      <li>عرض تقديمي للمشروع المميز، يُعرض أمام لجنة التحكيم.</li>
+      <li>هذا الموقع الإلكتروني، ليكون مرجعًا للطلاب وأولياء الأمور في أي وقت.</li>
+    </ul>
+  </div>
 </section>
-<section>
-<h2>مخاطر التدخين</h2>
-<ul>
-<li>النيكوتين مادة مسببة للإدمان، فيتحول التدخين من تجربة عابرة إلى عادة يصعب تركها.</li>
-<li>أمراض القلب والشرايين وارتفاع ضغط الدم والجلطات.</li>
-<li>سرطان الرئة والحنجرة والفم، وأمراض الجهاز التنفسي المزمنة وضيق التنفس.</li>
-<li>ضعف اللياقة البدنية والتركيز والذاكرة، وهو ما ينعكس مباشرة على التحصيل الدراسي والرياضة.</li>
-<li>اصفرار الأسنان ورائحة الفم الكريهة وشيخوخة الجلد المبكرة.</li>
-<li>التدخين السلبي يؤذي من حول المدخن من أسرته وزملائه، وخاصة الأطفال والمرضى.</li>
-<li>الشيشة والسجائر الإلكترونية ليستا بديلًا آمنًا، ففيهما النيكوتين ومواد ضارة بالرئة والقلب.</li>
-<li>إهدار المال في عادة تضر ولا تنفع، وقد تكون بوابة لتجربة مواد أخطر.</li>
-</ul>
-<div class="card warn"><p>كل سيجارة خطوة نحو المرض، وكل يوم بلا تدخين خطوة نحو صحة أفضل. الإقلاع ممكن، وطلب المساعدة أول الطريق.</p></div>
+<section class="panel" id="panel-smoking" role="tabpanel" aria-labelledby="tab-smoking">
+  <div class="section-head">
+    <span class="kicker">القسم الأول</span>
+    <h2>التدخين: ما هو، ولماذا هو خطر؟</h2>
+  </div>
+  <div class="card">
+    <p>التدخين هو استنشاق دخان التبغ المحترق. والدخان ليس بخارًا خفيفًا يمر ويذهب، بل خليط من آلاف المركبات الكيميائية، كثير منها سام، ويصل إلى الرئة ثم إلى الدم ثم إلى بقية أعضاء الجسم. والنيكوتين الموجود في التبغ مادة شديدة الإدمان، وهي التي تجعل الإقلاع صعبًا حتى عند من يريد الإقلاع فعلًا.</p>
+    <p>وتقول منظمة الصحة العالمية إن جميع أشكال استخدام التبغ ضارة، وإنه لا يوجد مستوى آمن من التعرض له، وإن التبغ يضر تقريبًا كل عضو في الجسم ويسبب السرطان وأمراض القلب والسكتة وأمراض الرئة وضعف الخصوبة وضعف المناعة والوفاة المبكرة.</p>
+  </div>
+  <div class="card soft">
+    <h3>أشكال التبغ ومنتجات النيكوتين</h3>
+    <table>
+      <thead><tr><th>المنتج</th><th>كيف يُستخدم</th><th>ملاحظة توعوية</th></tr></thead>
+      <tbody>
+        <tr><td><strong>السجائر</strong></td><td>حرق التبغ واستنشاق الدخان</td><td>الشكل الأكثر شيوعًا، ويجمع بين أضرار النيكوتين وأضرار الدخان والقطران.</td></tr>
+        <tr><td><strong>الشيشة (الأرجيلة)</strong></td><td>حرق التبغ المنكه بالفحم ومرور الدخان عبر الماء</td><td>الماء لا يرشّح المواد الضارة، والجلسة الواحدة قد تعرّض المستخدم لكمية دخان كبيرة.</td></tr>
+        <tr><td><strong>السيجارة الإلكترونية</strong></td><td>تسخين سائل يحتوي غالبًا على النيكوتين وبخّاخات ونكهات</td><td>ليست آمنة، والنيكوتين فيها مسبب للإدمان، وخاصة خطرها على المراهقين.</td></tr>
+        <tr><td><strong>التبغ المسخّن</strong></td><td>تسخين التبغ دون حرقه المباشر</td><td>يظل تبغًا بنيكوتين ومواد ضارة، ولا يُعد بديلًا آمنًا.</td></tr>
+        <tr><td><strong>السيكار والبيدِي والغليون</strong></td><td>تدخين تبغ غير مصنّع في لفائف</td><td>مخاطرها لا تقل عن السجائر، وقد تزيد مع طول مدة التدخين.</td></tr>
+        <tr><td><strong>التبغ بدون دخان (السعوط والمضغ)</strong></td><td>وضعه في الفم أو الأنف</td><td>يرتبط بأمراض الفم واللثة والسرطانات، وليس بديلًا آمنًا للسجائر.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="section-head">
+    <span class="kicker">لماذا يبدأ الطالب؟</span>
+    <h2>أسباب البدء في سن المراهقة</h2>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>ضغط الأصدقاء</h3>
+      <p>الرغبة في الانتماء إلى مجموعة، والخوف من السخرية، وتصور أن التدخين علامة نضج أو استقلال.</p>
+    </div>
+    <div class="card">
+      <h3>التقليد</h3>
+      <p>تقليد أحد الوالدين أو الأخوة أو شخصية محبوبة، خاصة إذا كانت صورة التدخين مرتبطة في الذاكرة بصورة إيجابية.</p>
+    </div>
+    <div class="card">
+      <h3>حب الاستطلاع</h3>
+      <p>تجربة أول سيجارة بدافع المعرفة أو التحدي، ثم تتحول التجربة إلى اعتياد بسبب النيكوتين.</p>
+    </div>
+    <div class="card">
+      <h3>الإعلان والدراما</h3>
+      <p>ظهور التدخين في الأعمال الفنية والمنصات الاجتماعية كأنه أمر عادي أو جاذب، دون إظهار الأثر الحقيقي.</p>
+    </div>
+    <div class="card">
+      <h3>الهروب من الضغط</h3>
+      <p>استخدام التدخين كوسيلة مزعومة للتهدئة عند التوتر أو القلق أو ضغط الدراسة، وهو تصور خاطئ لأن النيكوتين نفسه يزيد القلق عند نقصه.</p>
+    </div>
+    <div class="card">
+      <h3>ضعف المهارة</h3>
+      <p>عدم معرفة الطالب كيف يرفض عرضًا دون أن يخسر أصدقاءه، فيستسلم تجنبًا للحرج.</p>
+    </div>
+  </div>
+  <div class="card warn">
+    <h3>الدخان غير المباشر ليس أقل خطرًا</h3>
+    <p>من يشارك المدخن المكان يستنشق جزءًا من الدخان نفسه. وتذكر منظمة الصحة العالمية أن أكثر من ١٫٦ مليون من غير المدخنين يموتون سنويًا بسبب التعرض للدخان غير المباشر. ولهذا فإن حماية غير المدخنين ليست رفاهية، وهي أيضًا سبب وجيه لأن يكون التدخين في محيط المدرسة ممنوعًا تمامًا.</p>
+  </div>
+  <div class="card">
+    <h3>ماذا يحدث في الجسم بعد الإقلاع؟</h3>
+    <p>الجسم يبدأ في التعافي من أول أيام الإقلاع، وتستمر الفائدة في الزيادة مع الوقت. الإقلاع في أي عمر ينفع، وكلما كان أبكر كان أفضل. ومن المهم أن يعرف الطالب أن الشعور بالتوتر أو الصداع في الأيام الأولى ليس دليلًا على أن الإقلاع غير ممكن، بل جزء من تكيّف الجسم مع غياب النيكوتين، ويزول تدريجيًا، ويمكن دعمه بالمتابعة مع مختص.</p>
+  </div>
 </section>
-<section>
-<h2>مخاطر المخدرات</h2>
-<ul>
-<li>تدمير خلايا المخ وضعف الذاكرة والانتباه واتخاذ القرار، وتراجع المستوى الدراسي.</li>
-<li>اضطرابات نفسية كالقلق والاكتئاب والعدوانية والهلاوس، وقد تصل إلى الانتحار أو إيذاء الآخرين.</li>
-<li>أمراض القلب والكبد والكلى، وتلف الجهاز العصبي، وخطر الجرعة الزائدة التي قد تؤدي إلى الوفاة.</li>
-<li>التفكك الأسري وفقدان ثقة الأهل والأصدقاء، والعزلة والانحراف.</li>
-<li>مشكلات قانونية جسيمة، فالتعاطي والاتجار بالمخدرات جرائم يعاقب عليها القانون بعقوبات شديدة.</li>
-<li>حوادث الطرق والعنف والسرقة، إذ ترتبط المخدرات بنسبة كبيرة من الجرائم والحوادث.</li>
-<li>العدوى بالأمراض المنقولة بالدم عند مشاركة أدوات التعاطي.</li>
-</ul>
-<div class="card warn"><p>المخدرات وهمٌ بالسعادة لحظات، وثمنه صحة الإنسان ومستقبله وحريته. لا تجرب، ولا تقترب، وابتعد عن رفاق السوء.</p></div>
+<section class="panel" id="panel-drugs" role="tabpanel" aria-labelledby="tab-drugs">
+  <div class="section-head">
+    <span class="kicker">القسم الثاني</span>
+    <h2>المخدرات: التعريف والأنواع</h2>
+  </div>
+  <div class="card">
+    <p>الإدمان اضطراب مزمن في صحة الإنسان وسلوكه، يتسم بالتعاطي القهري لمادة أو سلوك رغم الأضرار الواضحة، ويصاحبه تغيّر في دوائر المخ المرتبطة بالمكافأة والتحكم. وهذه نقطة يجب أن تُقال بوضوح: الإدمان ليس «سوء اختيار» يوميًا فقط، بل حالة صحية تحتاج علاجًا، لكنها في الوقت نفسه لا تُعفى الإنسان من مسؤولية طلب المساعدة والبدء في العلاج.</p>
+  </div>
+  <div class="card soft">
+    <h3>تصنيف عام للمواد المؤثرة على العقل</h3>
+    <table>
+      <thead><tr><th>الفئة</th><th>الأثر الأساسي</th><th>أمثلة عامة</th></tr></thead>
+      <tbody>
+        <tr><td><strong>المنشّطات</strong></td><td>زيادة اليقظة والطاقة وسرعة ضربات القلب، وقد تؤدي إلى قلق وأرق وتوتر وتسمم.</td><td>الكوكايين، الأمفيتامينات، بعض أدوية التحكم في الشهية عند إساءة استخدامها.</td></tr>
+        <tr><td><strong>المثبّطات</strong></td><td>إبطاء نشاط الجهاز العصبي والشعور بالهدوء المؤقت، وقد تسبب تراجع التنفس.</td><td>المواد الأفيونية، المهدئات والمنومات عند استخدامها بغير وصف طبي.</td></tr>
+        <tr><td><strong>المهلوسات</strong></td><td>تشويه إدراك الحواس والزمان والمكان، وقد تسبب نوبات خوف شديدة.</td><td>مواد كيميائية وطبيعية مهلوسة متعددة.</td></tr>
+        <tr><td><strong>القنّب</strong></td><td>تأثير مزدوج يُوصف بالاسترخاء مع تشويش في التركيز والذاكرة عند بعض المستخدمين.</td><td>منتجاته ومشتقاته بأشكالها المختلفة.</td></tr>
+        <tr><td><strong>المواد المستنشقة</strong></td><td>دخان أو أبخرة تُستنشق من مواد منزلية، وخطرها كبير على القلب والمخ.</td><td>الغراء، مواد الطلاء، الوقود، بعض المذيبات.</td></tr>
+        <tr><td><strong>الأدوية الموصوفة</strong></td><td>إساءة الاستخدام تحوّل الدواء النافع إلى خطر إدمان وتسمم.</td><td>مسكنات أفيونية، مهدئات، منشطات تُستخدم بلا وصف.</td></tr>
+      </tbody>
+    </table>
+    <p><small>هذا التصنيف للتعريف العام فقط، ولا نذكر أسماء تجارية ولا طرق تعاطٍ. الغرض توعوي، ويكفي الطالب أن يعرف أن المادة التي تبدو «بسيطة» قد تكون قابلة للإدمان.</small></p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>لماذا يتحول الاستخدام إلى إدمان؟</h3>
+      <ul>
+        <li><strong>المكافأة السريعة:</strong> المادة تعطي شعورًا مكثفًا بالمتعة في وقت قصير، فيتعلم المخ ربطها بالمكافأة.</li>
+        <li><strong>التحمّل:</strong> يحتاج الجسم إلى كمية أكبر للحصول على الأثر نفسه، فتزيد الكمية والخطورة.</li>
+        <li><strong>الأعراض الانسحابية:</strong> التوقف يسبب ضيقًا جسديًا ونفسيًا، فيعود المستخدم للتعاطي لتجنب الضيق لا للمتعة.</li>
+        <li><strong>فقدان التحكم:</strong> تصبح الرغبة أقوى من القرار، ويستمر السلوك رغم وضوح الضرر.</li>
+      </ul>
+    </div>
+    <div class="card warn">
+      <h3>تصورات خاطئة شائعة</h3>
+      <ul class="checklist cross">
+        <li>«مرة واحدة لن تؤثر» — لا يوجد ضمان، والخطر يبدأ من أول استخدام.</li>
+        <li>«أنا أتحكم في نفسي» — الاعتماد لا يعرف نية الشخص، ويعتمد على المادة والجرعة والتكرار.</li>
+        <li>«المشكلة في الشخص الضعيف» — الإدمان يصيب مختلف الشخصيات والظروف.</li>
+        <li>«الانقطاع بالعزيمة كفاية» — العزيمة بداية مهمة، لكن كثيرين يحتاجون دعمًا طبيًا ونفسيًا.</li>
+      </ul>
+    </div>
+  </div>
 </section>
-<section>
-<h2>أنواع الإدمان</h2>
-<h3>إدمان المواد</h3>
-<ul>
-<li><strong>النيكوتين:</strong> في السجائر والشيشة والسجائر الإلكترونية.</li>
-<li><strong>الكحوليات:</strong> تؤثر في المخ والكبد وتسبب فقدان السيطرة على التصرفات.</li>
-<li><strong>الحشيش والماريجوانا:</strong> تؤثر في الذاكرة والتركيز والدافعية للتعلم.</li>
-<li><strong>الأفيون ومشتقاته كالهيروين والترامادول:</strong> من أخطر المواد إدمانًا، وجرعتها الزائدة قاتلة.</li>
-<li><strong>المنشطات كالكوكايين والأمفيتامينات والكبتاجون:</strong> تسبب الأرق والعدوانية وأمراض القلب والذهان.</li>
-<li><strong>المهدئات والمنومات:</strong> إساءة استخدامها دون إشراف طبي تؤدي إلى الاعتماد عليها.</li>
-<li><strong>المواد المستنشقة:</strong> كالمذيبات والغراء، وتتلف المخ والكبد والكلى.</li>
-</ul>
-<h3>إدمان السلوك</h3>
-<ul>
-<li>إدمان الإنترنت والألعاب الإلكترونية ومواقع التواصل، عندما يسيطر على وقت الطالب ودراسته ونومه.</li>
-<li>إدمان القمار والمراهنات، وما يسببه من خسائر مالية ومشكلات أسرية.</li>
-</ul>
-<p>علامات الخطر: تغير مفاجئ في الأصدقاء والمزاج، وتراجع الدرجات، وكثرة الكذب وطلب المال، واضطراب النوم والشهية، وإهمال المظهر والهوايات. ملاحظة هذه العلامات مبكرًا تنقذ صاحبها.</p>
+<section class="panel" id="panel-signs" role="tabpanel" aria-labelledby="tab-signs">
+  <div class="section-head">
+    <span class="kicker">القسم الثالث</span>
+    <h2>العلامات والأعراض التي تستحق الانتباه</h2>
+  </div>
+  <div class="card note">
+    <p>لا تُستخدم هذه القائمة للحكم على أحد ولا لاتهامه. ظهور علامة واحدة لا تعني أن الشخص مدخن أو مدمن؛ بعض العلامات قد تنتج من التعب أو الضغط الدراسي أو المرض. لكن اجتماع عدة علامات معًا، وظهورها فجأة، وتزامنها مع تغيّر في الصحبة أو المصروف، كلها أسباب مشروعة لسؤال هادئ من الأسرة أو من المرشد أو الأخصائي الاجتماعي.</p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>علامات جسدية</h3>
+      <ul>
+        <li>رائحة دخان أو تبغ ملازمة للملابس أو النفس أو الحقيبة.</li>
+        <li>تغيّر في الشهية أو الوزن دون سبب واضح.</li>
+        <li>سعال متكرر أو ضيق نفس أو صداع مستمر.</li>
+        <li>احمرار العينين أو انسداد الأنف المتكرر.</li>
+        <li>اضطراب النوم، أو سهر غير معتاد، أو نعاس شديد في الصباح.</li>
+        <li>إهمال المظهر والنظافة الشخصية بعد أن كان حريصًا عليها.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>علامات سلوكية</h3>
+      <ul>
+        <li>الانفراد المفرط والابتعاد عن الأسرة والأنشطة المعتادة.</li>
+        <li>تغيّر مفاجئ في الصحبة والحديث عن أماكن جديدة غير معروفة.</li>
+        <li>طلب مال زائد أو بطرق غير معتادة، أو اختفاء أشياء من المنزل.</li>
+        <li>الغياب عن الحصص، أو التأخر المتكرر، أو ترك الأنشطة التي كان يحبها.</li>
+        <li>كذب متكرر وتجنب الإجابة عن أسئلة بسيطة.</li>
+        <li>الكسل واللامبالاة تجاه الدراسة والأهداف.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>علامات نفسية</h3>
+      <ul>
+        <li>تقلّب المزاج الحاد: عصبية غير معتادة، انفعال سريع، ثم هدوء غير طبيعي.</li>
+        <li>العزلة والحزن المستمر وفقدان المتعة بما كان ممتعًا.</li>
+        <li>القلق والتوتر الشديد، وخاصة في أوقات معينة من اليوم.</li>
+        <li>فقدان الثقة بالنفس، أو الشعور بالاضطهاد، أو رؤية أمور غير موجودة.</li>
+        <li>ضعف التركيز والنسيان المتكرر.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>علامات دراسية</h3>
+      <ul>
+        <li>هبوط مفاجئ في الدرجات بعد مستوى ثابت.</li>
+        <li>شرود في الحصة، وصعوبة متابعة الشرح، وإجابات غير مترابطة.</li>
+        <li>إهمال الواجبات، وعدم إحضار الكتب والأدوات.</li>
+        <li>خلافات مع المعلمين والزملاء بسبب سلوك متغيّر.</li>
+        <li>تغيّر في شكل الخط والكتابة، أو تراجع في التنظيم العام.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card">
+    <h3>كيف تسأل صديقًا دون أن تفقده؟</h3>
+    <ol>
+      <li>اختر وقتًا هادئًا ومكانًا آمنًا، لا وقت غضب ولا أمام الآخرين.</li>
+      <li>ابدأ من الخاص لا من الاتهام: «لاحظت إنك متضايق الفترة اللي فاتت، إيه اللي حصل؟»</li>
+      <li>لا تستخدم ألفاظًا وصفية تجرح: «أنت مدمن» تجعل الطرف الآخر يدافع بدل أن يتكلم.</li>
+      <li>أنصت أكثر مما تتكلم، ولا تقاطع ولا تصدر حكمًا فوريًا.</li>
+      <li>لا تشاركه التجربة ولا تقترح تجربة؛ عرّفه على طرق المساعدة واعرض أن يذهب معك للأخصائي الاجتماعي.</li>
+      <li>لا تبقَ صامتًا إذا صار الخطر واضحًا على صحته أو حياته، وتحدّث لشخص كبير موثوق، وهذا ليس خيانة بل نجدة.</li>
+    </ol>
+  </div>
 </section>
-<section>
-<h2>طرق الوقاية</h2>
-<ul>
-<li>قل «لا» بثقة وحسم عند عرض سيجارة أو مادة مخدرة، وابتعد عن المكان فورًا.</li>
-<li>اختر أصدقاءك بعناية، فرفاق السوء أول طريق الوقوع.</li>
-<li>اشغل وقت فراغك بالرياضة والقراءة والأنشطة المدرسية والهوايات النافعة.</li>
-<li>تعلم عن المخاطر من مصادر موثوقة، ولا تصدق أن التجربة مرة واحدة لا تضر.</li>
-<li>تحدث مع أسرتك ومعلميك والأخصائي الاجتماعي عند تعرضك لضغط أو إغراء.</li>
-<li>حافظ على صلاتك وقيمك، فالوازع الديني والأخلاقي حصن قوي ضد الانحراف.</li>
-<li>على الأسرة متابعة الأبناء والحوار معهم وملاحظة أي تغير في سلوكهم مبكرًا.</li>
-<li>على المدرسة نشر التوعية بالندوات والأنشطة، وتفعيل دور جماعة مناهضة التدخين والمخدرات.</li>
-</ul>
-<div class="card"><p>الوقاية خير من العلاج: معلومة صحيحة، وصديق صالح، ووقت مشغول بالنافع، هي أقوى حماية.</p></div>
+<section class="panel" id="panel-effects" role="tabpanel" aria-labelledby="tab-effects">
+  <div class="section-head">
+    <span class="kicker">القسم الرابع</span>
+    <h2>الآثار: صحية ونفسية واجتماعية ودراسية</h2>
+  </div>
+  <table>
+    <caption>خريطة الأثر: ماذا يحدث ومن يتأثر</caption>
+    <thead><tr><th>المجال</th><th>الأثر</th><th>لماذا يهم الطالب</th></tr></thead>
+    <tbody>
+      <tr><td><strong>الصحة الجسدية</strong></td><td>أمراض القلب والشرايين، السكتة، أمراض الرئة المزمنة، أكثر من عشرين نوعًا من السرطان، ضعف المناعة، ضعف الخصوبة.</td><td>لا يظهر الأثر كاملًا في يوم، لكنه يتراكم. الضرر الذي لا يُرى اليوم قد يظهر بعد سنوات طويلة.</td></tr>
+      <tr><td><strong>الصحة النفسية</strong></td><td>القلق، تذبذب المزاج، الأرق، التوتر، وفي الحالات الشديدة ذهان أو نوبات هلع مرتبطة بالمواد.</td><td>كثير من الطلاب يبدأون التدخين «للتهدئة» ثم يجدون أنفسهم أكثر توترًا بسبب احتياج النيكوتين.</td></tr>
+      <tr><td><strong>الأسرة</strong></td><td>الصراع والانعدام بين الأبناء والآباء، الإحساس بالعجز، أحيانًا العنف والتفكك.</td><td>الأسرة أول من يتأثر، وقوة العلاقة الأسرية هي من أقوى عوامل الحماية.</td></tr>
+      <tr><td><strong>الدراسة</strong></td><td>ضعف التركيز والذاكرة، الغياب المتكرر، هبوط الدرجات، احتمال ترك التعليم.</td><td>سنوات الثانوية تحدد المسار الجامعي والمهني، والوقت لا يعود.</td></tr>
+      <tr><td><strong>المال</strong></td><td>انتقال جزء من دخل الأسرة من الاحتياجات الأساسية إلى المواد الضارة.</td><td>التدخين يستهلك مصروفًا شهريًا ثابتًا، والإدمان يستهلك أكثر مع الوقت.</td></tr>
+      <tr><td><strong>المجتمع</strong></td><td>زيادة الحوادث والعنف، ضعف الإنتاجية، وأضرار على غير المستخدمين بالدخان غير المباشر.</td><td>ما يظنه الطالب سلوكًا شخصيًا ينتقل أثره إلى من حوله.</td></tr>
+      <tr><td><strong>المستقبل</strong></td><td>التعثر في العمل والعلاقات، ومشكلات قانونية في حال الحيازة أو الترويج.</td><td>القانون المصري يجرّم الاتجار والترويج للمواد المخدرة، والعقوبة تصل إلى السجن.</td></tr>
+    </tbody>
+  </table>
+  <div class="split">
+    <div class="card">
+      <h3>الأثر على التركيز والذاكرة</h3>
+      <p>التركيز في الحصة يحتاج نومًا منظمًا وتغذية سليمة وصحة نفسية مستقرة. والمواد المؤثرة على المخ تفسد هذه الأركان الثلاثة. الطالب قد يشعر بعد استخدام بعض المواد بنشاط قصير، لكنه يدفع بعده ثمنًا في الانتباه والذاكرة وقدرة التحمل، وهذا يفسر الهبوط الدراسي المفاجئ الذي لا يكون سببه «كسلًا» بل تغيّرًا حقيقيًا في الحالة الصحية.</p>
+    </div>
+    <div class="card">
+      <h3>الأثر على العلاقات</h3>
+      <p>الدائرة الأولى التي تبدأ فيها المواد تكون غالبًا دائرة الصحبة. يضيق عالم الطالب تدريجيًا، ويبتعد عن الأصدقاء القدامى وعن الأسرة والأنشطة، ويصبح كل شيء في خدمة الحصول على المادة أو إخفاء الأثر. وهذا هو السبب الذي يجعل العلاج الناجع لا يعتمد على وقف المادة وحدها، بل يعيد بناء شبكة العلاقات والروتين اليومي.</p>
+    </div>
+  </div>
 </section>
-<section>
-<h2>طرق العلاج</h2>
-<p>الإدمان مرض يمكن علاجه، وليس عيبًا يخجل منه الإنسان. كلما بدأ العلاج مبكرًا كانت فرص الشفاء أكبر. خطوات العلاج:</p>
-<ul>
-<li><strong>الاعتراف بالمشكلة وطلب المساعدة:</strong> أول خطوة وأهمها، من الأسرة أو الأخصائي الاجتماعي أو الخط الساخن.</li>
-<li><strong>التقييم الطبي والنفسي:</strong> لتحديد نوع المادة ودرجة الاعتماد والحالة الصحية.</li>
-<li><strong>سحب السموم:</strong> تحت إشراف طبي للتعامل الآمن مع أعراض الانسحاب.</li>
-<li><strong>العلاج النفسي والسلوكي:</strong> جلسات فردية وجماعية لتعلم مهارات رفض التعاطي ومواجهة الضغوط.</li>
-<li><strong>التأهيل الاجتماعي:</strong> العودة التدريجية إلى الدراسة والأنشطة والعلاقات السليمة.</li>
-<li><strong>المتابعة ومنع الانتكاس:</strong> الاستمرار في الجلسات والدعم الأسري بعد انتهاء العلاج.</li>
-</ul>
-<div class="card"><p>العلاج في مراكز صندوق مكافحة وعلاج الإدمان والتعاطي مجاني وفي سرية تامة، ومن يتقدم طواعية لطلب العلاج لا يتعرض للمساءلة القانونية عن التعاطي. اتصل بالخط الساخن <span class="num">16023</span> في أي وقت.</p></div>
+<section class="panel" id="panel-prevention" role="tabpanel" aria-labelledby="tab-prevention">
+  <div class="section-head">
+    <span class="kicker">القسم الخامس</span>
+    <h2>الوقاية: عوامل الخطر والحماية</h2>
+  </div>
+  <div class="grid two">
+    <div class="card warn">
+      <h3>عوامل الخطر</h3>
+      <ul class="checklist cross">
+        <li>التدخين أو الإدمان في محيط الأسرة القريب.</li>
+        <li>ضعف المراقبة الأسرية والاهتمام بالتغيرات المبكرة.</li>
+        <li>صحبة تدفع إلى التجربة وتستخدم السخرية كوسيلة ضغط.</li>
+        <li>الفضول وضعف مهارة الرفض.</li>
+        <li>القلق والاكتئاب وضغط الدراسة دون دعم نفسي.</li>
+        <li>ضغوط الفقر والبيئة الاجتماعية المهمشة.</li>
+        <li>التعرض لإعلانات ومحتوى يزين التدخين دون إظهار أضراره.</li>
+        <li>سهولة الوصول إلى المواد وغياب الرقابة على من يروجها.</li>
+      </ul>
+    </div>
+    <div class="card soft">
+      <h3>عوامل الحماية</h3>
+      <ul class="checklist">
+        <li>علاقة دافئة وواضحة مع الأسرة وحوار بلا خوف.</li>
+        <li>مهارة قول «لا» بثقة وتغيير مسار الضغط.</li>
+        <li>صحبة تحترم القرار وتشارك في أنشطة مفيدة.</li>
+        <li>الانتماء إلى جماعة مدرسية أو فريق رياضي أو نشاط فني.</li>
+        <li>معلومات صحيحة عن المخاطر من مصادر رسمية.</li>
+        <li>الاهتمام بالصحة والنوم والرياضة والغذاء.</li>
+        <li>معرفة أرقام المساعدة وخطوات الإبلاغ الآمن.</li>
+        <li>الدعم النفسي المتاح في المدرسة (الأخصائي الاجتماعي والنفسي).</li>
+      </ul>
+    </div>
+  </div>
+  <div class="section-head">
+    <span class="kicker">مهارة عملية</span>
+    <h2>خمس مهارات رفض تحمي قرارك</h2>
+  </div>
+  <ol class="timeline">
+    <li><strong>الرفض المباشر الهادئ:</strong> «لا، شكرًا» جملة كاملة. لا تحتاج تفسيرًا ولا اعتذارًا طويلًا. الهدوء أقوى من الانفعال.</li>
+    <li><strong>تغيير الموضوع:</strong> «تعالى نجرب حاجة تانية» أو «أنا رايح آكل» — تحويل الانتباه يخفف الحرج ويخرج الموقف من نقطة الضغط.</li>
+    <li><strong>الابتعاد عن المكان:</strong> الخروج من المكان هو مهارة وليس خوفًا. من يخرج يحفظ قراره، ومن يبقى قد يتراجع تحت الضغط.</li>
+    <li><strong>الاستعانة بسبب جاهز:</strong> «أنا مش مسموح لي» أو «عندي التزام» سبب مختصر يُغلق الموضوع بلا مواجهة.</li>
+    <li><strong>طلب المساندة:</strong> الاتفاق مع صديق ثابت على الرفض معًا يجعل الرفض أسهل، والاتجاه للأخصائي الاجتماعي عند التكرار خطوة شجاعة.</li>
+  </ol>
+  <div class="card note">
+    <h3>الوقاية ليست درسًا واحدًا</h3>
+    <p>الوقاية الحقيقية هي استمرار: نشاط يتكرر كل شهر، ومعلومة تُذكّر بلا ملل، وقدوة يراها الطالب في بيته ومدرسته، وبيئة لا تسهّل الوصول إلى المواد. والجماعة لا تستطيع وحدها أن تفعل ذلك، لكنها تستطيع أن تكون بداية، وأن تبني جسورًا بين الطلاب والأسرة والمدرسة والأخصائي الاجتماعي والجهات الرسمية.</p>
+  </div>
 </section>
-<section>
-<h2>التواصل مع الجهات المختصة والتبليغ</h2>
-<div class="card"><p><strong>طلب العلاج والمشورة:</strong> الخط الساخن لصندوق مكافحة وعلاج الإدمان والتعاطي <span class="num">16023</span> — يعمل على مدار الساعة، والعلاج مجانًا وفي سرية تامة. الموقع الرسمي: drugcontrol.org.eg</p></div>
-<div class="card"><p><strong>الإبلاغ عن بيع أو ترويج المواد الممنوعة:</strong> قطاع الأمن العام بوزارة الداخلية <span class="num">115</span>، أو شرطة النجدة <span class="num">122</span>. بلاغك يحمي مدرستك وحيك، ولا تعرض نفسك للخطر بمواجهة البائعين بنفسك.</p></div>
-<div class="card warn"><p><strong>حالة طارئة:</strong> إذا فقد شخص وعيه أو توقف تنفسه بعد تعاطي مادة ما، اتصل بالإسعاف فورًا <span class="num">123</span> ولا تتركه وحده حتى تصل المساعدة.</p></div>
-<p>إذا لاحظت زميلًا يتعاطى أو يعرض مواد ممنوعة داخل المدرسة، أخبر الأخصائي الاجتماعي أو إدارة المدرسة فورًا، فإبلاغك حماية له ولزملائك وليس وشاية.</p>
+<section class="panel" id="panel-roles" role="tabpanel" aria-labelledby="tab-roles">
+  <div class="section-head">
+    <span class="kicker">القسم السادس</span>
+    <h2>من يفعل ماذا؟</h2>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>الطالب</h3>
+      <ul>
+        <li>أن يعرف الحقيقة عن المخاطر من مصدر رسمي لا من شائعات.</li>
+        <li>أن يختار صحبته بعناية، وأن يتدرب على قول «لا» بثقة.</li>
+        <li>أن يبلّغ فورًا إذا عرض عليه أحد مواد أو رأى ترويجًا داخل المدرسة أو حولها.</li>
+        <li>أن ينتبه لتغيّر سلوكه أو سلوك صديقه، ويسأل بلا اتهام.</li>
+        <li>أن يشارك في أنشطة الجماعة، فالمشاركة أفضل من التلقي.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>المعلم</h3>
+      <ul>
+        <li>دمج التوعية في الحصص بمناسبة وبلا مبالغة، وربطها بالمنهج عند الإمكان.</li>
+        <li>ملاحظة التغيّر المبكر في الحضور والتركيز والمظهر، وتحويل الحالة للأخصائي الاجتماعي.</li>
+        <li>عدم السخرية من الطالب أمام زملائه، فالسخرية تغلق باب الحوار.</li>
+        <li>أن يكون قدوة في السلوك والحديث عن الصحة.</li>
+        <li>تشجيع الطلاب على الأنشطة والرياضة والفن كبدائل حقيقية.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>الأسرة</h3>
+      <ul>
+        <li>الحوار الهادئ المتكرر بدل التحقيق والاتهام.</li>
+        <li>معرفة أصدقاء الابن وأماكن تواجده ووقت عودته.</li>
+        <li>الانتباه لتغيّر المصروف والنوم والمزاج دون تجسس مهين.</li>
+        <li>طلب المساعدة مبكرًا من المدرسة أو من خط المساعدة بدل الانتظار.</li>
+        <li>الامتناع عن التدخين أمام الأبناء، فالتقليد من أقوى أسباب البدء.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>المدرسة</h3>
+      <ul>
+        <li>بيئة خالية من التدخين في كل مرافقها.</li>
+        <li>برامج توعية منتظمة بالتعاون مع الجهات الرسمية.</li>
+        <li>دعم الأخصائي الاجتماعي والنفسي وتوفير مساحة آمنة للحديث.</li>
+        <li>إجراءات واضحة للتعامل مع حالات الترويج داخل المدرسة.</li>
+        <li>أنشطة بديلة جاذبة: رياضة، مسرح، صحافة مدرسية، خدمة مجتمع.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>جماعة مناهضة التدخين والمخدرات</h3>
+      <ul>
+        <li>تنظيم الندوات وحلقات النقاش داخل المدرسة.</li>
+        <li>إنتاج مواد توعوية مبسطة: مطويات وملصقات وبطاقات.</li>
+        <li>تعريف الطلاب بأرقام المساعدة الرسمية وخطوات الإبلاغ.</li>
+        <li>متابعة الأنشطة وتوثيقها بالصور والتقارير.</li>
+        <li>الربط بين الطلاب والأخصائي الاجتماعي عند الحاجة.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>الأخصائي الاجتماعي</h3>
+      <ul>
+        <li>استقبال الحالات بسرية واحترام ودون إصدار أحكام.</li>
+        <li>تقييم الحالة وتحويلها إلى الجهة الصحية أو النفسية المختصة.</li>
+        <li>التواصل مع الأسرة بالطريقة التي تحمي الطالب.</li>
+        <li>متابعة الحالة داخل المدرسة وتسهيل عودتها للدراسة.</li>
+        <li>الإشراف على الجماعة وتوجيه أنشطتها.</li>
+      </ul>
+    </div>
+  </div>
 </section>
-<section>
-<h2>أنشطة جماعتنا</h2>
-<p>قامت جماعة مناهضة التدخين والمخدرات بمدرستنا بأنشطة توعوية داخل المدرسة، منها عقد أكثر من ندوة عن مخاطر التدخين والمخدرات للطلاب، وكان من بينها ندوة تحدث فيها د. احمد شوري، وذلك تحت إشراف الأخصائي الاجتماعي أ / عزيزة عباس.</p>
-<ul>
-<li>ندوات توعية بمخاطر التدخين والمخدرات وطرق الوقاية منها.</li>
-<li>إعداد بحث ومطوية وملصقات وبطاقات توعية قابلة للطباعة وتوزيعها على الطلاب.</li>
-<li>إعداد عرض تقديمي للمشروع المميز يعرض إنجازات الجماعة داخل المجتمع المدرسي وخارجه.</li>
-<li>إنشاء هذا الموقع التوعوي ليصل إلى الطلاب والمعلمين في أي وقت ومن أي مكان.</li>
-</ul>
-<p>هدفنا أن تستمر هذه الأنشطة طوال العام، وأن يكون كل طالب سفيرًا للوعي بين أسرته وأصدقائه.</p>
+<section class="panel" id="panel-treatment" role="tabpanel" aria-labelledby="tab-treatment">
+  <div class="section-head">
+    <span class="kicker">القسم السابع</span>
+    <h2>العلاج: خطوات واقعية</h2>
+  </div>
+  <div class="card soft">
+    <p>الإدمان حالة قابلة للعلاج، وكثيرون يتعافون ويعودون إلى حياتهم ودراستهم. والعلاج ليس خطوة واحدة، بل مسار: اعتراف، ثم طلب مساعدة، ثم تقييم طبي، ثم خطة علاج ومتابعة. وأهم ما يجب أن يعرفه الطالب أن طلب المساعدة ليس ضعفًا ولا وصمة، وأن السرية مكفولة في خط المساعدة الرسمي المجاني.</p>
+  </div>
+  <ol class="timeline">
+    <li><strong>الاعتراف بالمشكلة:</strong> أصعب خطوة وأهمها: أن يقول الشخص لنفسه إن ما يفعله يضره. لا يشترط أن يعلن ذلك للناس، يكفي أن يقرّ به لنفسه ولشخص واحد يثق به.</li>
+    <li><strong>طلب المساعدة:</strong> الاتصال بخط المساعدة الرسمي أو التحدث إلى الأخصائي الاجتماعي أو إلى أحد الوالدين أو طبيب موثوق. في هذه الخطوة لا تُطلب شروط ولا تُفرض وصاية، بل يُستمع ويُوجَّه.</li>
+    <li><strong>التقييم الطبي والنفسي:</strong> تحديد نوع المادة ودرجة الاعتماد والحالة الصحية والنفسية، لأن الخطة تختلف باختلاف الحالة. بعض حالات الانسحاب تحتاج إشرافًا طبيًا ولا تُدار بالعزيمة وحدها.</li>
+    <li><strong>التعافي الجسدي:</strong> التعامل مع الأعراض الانسحابية تحت إشراف مختص، ومعالجة أي مضاعفات صحية ناتجة عن الاستخدام.</li>
+    <li><strong>التأهيل النفسي والسلوكي:</strong> فهم الأسباب التي دفعت للاستخدام، وتعلم مهارات مواجهة الضغط والرغبة الملحّة، وبناء روتين يومي صحي.</li>
+    <li><strong>دعم الأسرة والمجتمع:</strong> إشراك الأسرة في الخطة بوعي، وإعادة بناء الثقة تدريجيًا، وتهيئة بيئة لا تسهّل العودة للمادة.</li>
+    <li><strong>الوقاية من الانتكاس:</strong> الانتكاس احتمال وارد في مسار التعافي، ولا يعني الفشل. المهم أن يكون هناك خطة واضحة لما يُفعل عند أول علامة خطر، ومتابعة مستمرة.</li>
+  </ol>
+  <div class="grid two">
+    <div class="card">
+      <h3>ماذا أقول عندما أطلب المساعدة؟</h3>
+      <ul>
+        <li>«أنا محتاج أسأل عن حاجة بتقلقني، ومحتاج مساعدة».</li>
+        <li>«أنا مش عارف أبدأ منين، ومحتاج أعرف الخطوة الأولى».</li>
+        <li>«في حد قريب مني بيعاني، وإزاي أقدر أساعده من غير ما أخسره؟»</li>
+        <li>«عايز أعرف إزاي أبلّغ عن حد بيبيع مواد، وأنا خايف على نفسي».</li>
+      </ul>
+      <p><small>كل هذه الجمل كافية لبدء مكالمة. لا تحتاج أن تكون متأكدًا من كل شيء قبل أن تطلب المساعدة.</small></p>
+    </div>
+    <div class="card warn">
+      <h3>ما لا يجب فعله</h3>
+      <ul class="checklist cross">
+        <li>لا تحاول سحب المادة من شخص يعاني بالقوة وحدك، وخاصة في حالة تسمم أو حالة صحية طارئة.</li>
+        <li>لا تشارك شخصًا في تجربة «للتأكد» أو «للتجربة».</li>
+        <li>لا تواجه شخصًا أمام أصدقائه أو في مكان عام.</li>
+        <li>لا تعطِ وعودًا لا تستطيع الوفاء بها مثل كتم الأمر للأبد.</li>
+        <li>لا تنتظر «لحد ما يكبر» أو «لحد ما يبطل لوحده»، فالتدخل المبكر أنجح.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-hotlines" role="tabpanel" aria-labelledby="tab-hotlines">
+  <div class="section-head">
+    <span class="kicker">القسم الثامن</span>
+    <h2>أرقام رسمية تحتاجها</h2>
+  </div>
+  <div class="card note">
+    <p>هذه الأرقام الرسمية للجهات المعنية في مصر. اتصل بها عند الحاجة إلى علاج أو مشورة أو إبلاغ. احفظها في هاتفك، فهي قد تكون الفارق في لحظة.</p>
+  </div>
+  <div class="grid two">
+    <div class="hotline">
+      <div class="digits">16023</div>
+      <div>
+        <div><strong>صندوق مكافحة وعلاج الإدمان والتعاطي</strong></div>
+        <div class="meta">لطلب العلاج والمشورة في سرية تامة ومجانًا، وللاستفسار عن أماكن العلاج.</div>
+      </div>
+    </div>
+    <div class="hotline">
+      <div class="digits">15363</div>
+      <div>
+        <div><strong>الإدارة العامة لمكافحة المخدرات</strong></div>
+        <div class="meta">للإبلاغ عن بيع أو ترويج المواد المخدرة.</div>
+      </div>
+    </div>
+    <div class="hotline">
+      <div class="digits">115</div>
+      <div>
+        <div><strong>قطاع الأمن العام</strong></div>
+        <div class="meta">لتلقي البلاغات والاستفسارات الأمنية.</div>
+      </div>
+    </div>
+    <div class="hotline">
+      <div class="digits">122</div>
+      <div>
+        <div><strong>شرطة النجدة</strong></div>
+        <div class="meta">للحالات الطارئة والاستغاثة الأمنية.</div>
+      </div>
+    </div>
+    <div class="hotline">
+      <div class="digits">123</div>
+      <div>
+        <div><strong>الإسعاف</strong></div>
+        <div class="meta">للحالات الطبية الطارئة، ومنها حالات التسمم أو ضيق التنفس.</div>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <h3>قبل الاتصال: جهّز هذه المعلومات</h3>
+    <ul>
+      <li>نوع المشكلة باختصار: علاج، أم استشارة، أم إبلاغ.</li>
+      <li>عمر الشخص المعني وحالته الصحية العامة.</li>
+      <li>نوع المادة إن كانت معروفة، ومدة الاستخدام.</li>
+      <li>أي علامة خطر حالية: صعوبة تنفس، فقدان وعي، تشنج، ألم صدر.</li>
+    </ul>
+    <p>وفي الحالات الطارئة التي فيها خطر على الحياة، الأولوية للاتصال بالإسعاف أو بأقرب مستشفى قبل أي خطوة أخرى.</p>
+  </div>
+</section>
+<section class="panel" id="panel-faq" role="tabpanel" aria-labelledby="tab-faq">
+  <div class="section-head">
+    <span class="kicker">القسم التاسع</span>
+    <h2>أسئلة شائعة</h2>
+  </div>
+  <div class="accordion" id="faq-accordion">
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-0" id="faq-btn-0">
+        <span>هل السيجارة الإلكترونية أقل ضررًا من السجائر؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-0" role="region" aria-labelledby="faq-btn-0">
+        <p>ليست آمنة. هي غالبًا تحتوي على النيكوتين المسبب للإدمان، وعلى مواد أخرى قد تضر الجهاز التنفسي. والقول بأنها «أقل ضررًا» لا يجعلها خيارًا مناسبًا لطالب في سن المراهقة، وقد يؤثر النيكوتين فيها على نمو المخ في هذه السن.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+        <span>أنا أدخّن مرة كل فترة، هل أنا مدخن؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+        <p>المهم ليس العدد فقط، بل النمط. من يدخن بشكل متقطع يعرض نفسه للنيكوتين والنفس والدخان، ويقترب من الاعتياد دون أن ينتبه. الأصدق أن تسأل: هل أستطيع التوقف شهرًا كاملًا بلا انزعاج؟ إن كانت الإجابة لا، فالأمر يستحق الحديث مع مختص.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+        <span>هل الشيشة أقل من السيجارة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+        <p>لا. جلسة الشيشة الواحدة قد تُدخل كمية كبيرة من الدخان إلى الجسم، والماء لا يرشّح المواد الضارة. وتضاف مخاطر أخرى تتعلق بالفحم والتدخين الجماعي.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+        <span>كيف أرفض دون أن أخسر أصحابي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+        <p>الرفض الهادئ الواضح «لا، شكرًا» مع تغيير الموضوع، والخروج من المكان إذا لزم، والاتفاق مع صديق على الرفض معًا. من يسخر من قرارك لا يخسرك، أنت الذي تعرف أن الحفاظ على نفسك أهم من رضاه.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+        <span>هل الإدمان يمكن علاجه فعلًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+        <p>نعم، الإدمان حالة قابلة للعلاج، وهناك مسارات علاج فعالة تشمل الدعم النفسي والسلوكي والطبي والمتابعة. التعافي لا يعني العودة إلى الصفر، بل بناء حياة مستقرة، والانتكاس وارد في المسار دون أن يعني الفشل.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+        <span>أنا خايف أتكلم، هل سيتم فضحي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+        <p>خط المساعدة الرسمي يعمل في سرية تامة. والأخصائي الاجتماعي في المدرسة ملتزم بالتعامل مع الحالة باحترام. الصمت هو الذي يعرّض الشخص للخطر أكثر.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+        <span>هل التدخين حرية شخصية؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+        <p>هو اختيار يخص صاحبه في بدايته، لكن أثره لا يخصه وحده: الدخان غير المباشر يضر من حولك، وتكلفة العلاج تقع على الأسرة والمجتمع. ولذلك تنظم القوانين أماكن التدخين وتحمي غير المدخنين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-7" id="faq-btn-7">
+        <span>ما أسرع طريقة لتوصيل المعلومة لصديقي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7">
+        <p>الحوار لا المحاضرة. ابدأ بسؤال عن حاله، وأعطه معلومة واحدة موثقة، واقترح خطوة عملية واحدة: مكالمة أو زيارة للأخصائي. التكرار الهادئ أنفع من الوعظ.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-8" id="faq-btn-8">
+        <span>أمي وأبي يدخنان في البيت، ماذا أفعل؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8">
+        <p>تحدث معهما بصدق عن الأثر عليك وعلى إخوتك، واطلب تحديد مكان للتدخين بعيدًا عن الغرف المغلقة على الأقل، وشجّعهما على السؤال عن طرق الإقلاع. ولا تتحمل مسؤولية قرارهما، لكن لك حق أن تطلب هواءً نظيفًا في بيتك.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-9" id="faq-btn-9">
+        <span>ما الفرق بين التوعية والترويع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9">
+        <p>التوعية تعطي معلومة صحيحة وخطوة عملية وأملًا في المساعدة. الترويع يخيف دون أن يقدم طريقًا. نحن نختار التوعية: معلومات دقيقة، ولغة محترمة، ومساعدة متاحة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-10" id="faq-btn-10">
+        <span>هل الشاي والقهوة والطاقة لهما علاقة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-10" role="region" aria-labelledby="faq-btn-10">
+        <p>المنبهات لا تُصنّف كمخدرات، لكن الإفراط في مشروبات الطاقة والكافيين قد يسبب خفقانًا وأرقًا وتوترًا، وقد يكون بوابة لاستخدام منبهات أقوى عند من يبحث عن مزيد من الطاقة. النوم الكافي والغذاء والرياضة هي المصدر الصحي للطاقة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-11" id="faq-btn-11">
+        <span>ماذا أفعل لو رأيت زميلًا يعرض مواد على آخرين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-11" role="region" aria-labelledby="faq-btn-11">
+        <p>أبلغ فورًا معلمًا أو الأخصائي الاجتماعي أو إدارة المدرسة، أو اتصل بالجهة المختصة. الإبلاغ ليس نميمة، بل حماية للزميل نفسه ولغيره، ويمكن أن يكون بسرية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-12" id="faq-btn-12">
+        <span>هل السجائر الخفيفة أقل ضررًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-12" role="region" aria-labelledby="faq-btn-12">
+        <p>لا يوجد تبغ آمن ولا مستوى آمن من التعرض، كما تؤكد منظمة الصحة العالمية. المصطلحات التسويقية مثل «خفيف» أو «ناعم» لا تعني السلامة، وقد تدفع المدخن إلى استنشاق أعمق لتعويض النيكوتين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-13" id="faq-btn-13">
+        <span>كيف أتعامل مع ضغط نفسي شديد بلا تدخين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-13" role="region" aria-labelledby="faq-btn-13">
+        <p>تنفس هادئ لعدة دقائق، مشي قصير، حديث مع شخص تثق به، تنظيم النوم، وتقليل الكافيين في المساء. وإذا استمر القلق أو الحزن أسابيع، فطلب المساعدة النفسية هو التصرف الصحيح، لا التدخين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq-panel-14" id="faq-btn-14">
+        <span>هل تعافى شخص واحد يعني أن التجربة آمنة لغيري؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq-panel-14" role="region" aria-labelledby="faq-btn-14">
+        <p>لا. استجابة الأجسام للمواد تختلف، والخطر يبدأ من أول استخدام. ولا يُقاس الخطر على تجربة فرد واحد، بل على ما تقوله الدراسات والجهات الصحية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-activities" role="tabpanel" aria-labelledby="tab-activities">
+  <div class="section-head">
+    <span class="kicker">القسم العاشر</span>
+    <h2>أنشطة الجماعة والمشروع المميز</h2>
+  </div>
+  <div class="card">
+    <h3>ما نفذته الجماعة فعلًا</h3>
+    <ul class="checklist">
+      <li>أكثر من ندوة توعوية داخل المدرسة عن أضرار التدخين والمخدرات وطرق الوقاية منها.</li>
+      <li>من بين الندوات ندوة ألقاها الدكتور أحمد شوري، وتناولت مخاطر التدخين وأثره على صحة الطالب ومستقبله.</li>
+      <li>الندوات نُظمت بإشراف الأخصائية الاجتماعية أ/ عزيزة عباس.</li>
+    </ul>
+  </div>
+  <div class="grid two">
+    <div class="card soft">
+      <h3>مكونات المشروع المميز</h3>
+      <ol>
+        <li><strong>البحث:</strong> ست صفحات A4 عن مخاطر التدخين والمخدرات وطرق الوقاية، مع أرقام الجهات الرسمية.</li>
+        <li><strong>المطوية:</strong> مطوية ثلاثية على A4 بالوجه والظهر، ستة أقسام تعريفية موجزة.</li>
+        <li><strong>الملصق والبطاقات:</strong> مادة توعوية قابلة للطباعة والتوزيع داخل الفصول.</li>
+        <li><strong>العرض التقديمي:</strong> عرض للمشروع أمام لجنة التحكيم يشرح الفكرة والأنشطة والأثر.</li>
+        <li><strong>الموقع:</strong> هذه الصفحة، لتبقى المعلومة متاحة لكل طالب وولي أمر في أي وقت.</li>
+      </ol>
+    </div>
+    <div class="card">
+      <h3>ماذا نريد أن يحدث بعد المشروع؟</h3>
+      <ul>
+        <li>أن يبقى موضوع التوعية حاضرًا في المدرسة بعد المسابقة لا موسميًا.</li>
+        <li>أن يعرف كل طالب رقم 16023 ورقم الإبلاغ، وأن يحفظهما.</li>
+        <li>أن يجد الطالب الذي يحتاج مساعدة بابًا مفتوحًا عند الأخصائي الاجتماعي.</li>
+        <li>أن تنضم أعداد جديدة من الطلاب إلى الجماعة كل عام.</li>
+        <li>أن تشارك الأسر في ندوة سنوية موجهة لأولياء الأمور.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card note">
+    <h3>كيف تنضم إلى الجماعة؟</h3>
+    <p>التسجيل متاح لطلاب المدرسة في بداية كل عام دراسي من خلال الأخصائية الاجتماعية أ/ عزيزة عباس. المطلوب: رغبة حقيقية في المشاركة، وحضور اجتماعات الجماعة، والالتزام بمواعيد الأنشطة. لا يُشترط مستوى دراسي معين، فالمهم هو الاهتمام والالتزام.</p>
+  </div>
+</section>
+<section class="panel" id="panel-sources" role="tabpanel" aria-labelledby="tab-sources">
+  <div class="section-head">
+    <span class="kicker">القسم الأخير</span>
+    <h2>المصادر والمراجع</h2>
+  </div>
+  <div class="card">
+    <p>كل معلومة في هذا الموقع تعود إلى مصدر مذكور أدناه. والمصادر الرقمية منشورة على مواقع جهات رسمية أو دولية، ويمكن لكل طالب أو معلم الرجوع إليها والتحقق منها.</p>
+    <ul class="src-list">
+      <li><strong>1.</strong> منظمة الصحة العالمية — صحيفة حقائق «التبغ والنيكوتين» (تحديث ٢٦ يونيو ٢٠٢٦) — <a href="https://www.who.int/news-room/fact-sheets/detail/tobacco" target="_blank" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/tobacco</a></li>
+      <li><strong>2.</strong> منظمة الصحة العالمية — معلومات عن الجرعة الزائدة من المواد الأفيونية — <a href="https://www.who.int/news-room/fact-sheets/detail/opioid-overdose" target="_blank" rel="noopener noreferrer">https://www.who.int/news-room/fact-sheets/detail/opioid-overdose</a></li>
+      <li><strong>3.</strong> صندوق مكافحة وعلاج الإدمان والتعاطي — جمهورية مصر العربية — <a href="https://www.drugcontrol.org.eg" target="_blank" rel="noopener noreferrer">https://www.drugcontrol.org.eg</a></li>
+      <li><strong>4.</strong> وزارة الداخلية المصرية — أرقام الخدمات الجماهيرية — <a href="https://www.moi.gov.eg/home/EmergancyNumber" target="_blank" rel="noopener noreferrer">https://www.moi.gov.eg/home/EmergancyNumber</a></li>
+      <li><strong>5.</strong> ورقة مسابقة جماعة مناهضة التدخين والمخدرات النموذجية — مديرية التربية والتعليم بقنا، توجيه عام التربية الاجتماعية، العام الدراسي ٢٠٢٦/٢٠٢٧</li>
+      <li><strong>6.</strong> وزارة التربية والتعليم والتعليم الفني — الأنشطة التربوية والتربية الاجتماعية</li>
+    </ul>
+  </div>
+  <div class="card soft">
+    <h3>ملاحظة منهجية</h3>
+    <p>التزمنا في هذا الموقع بالمبادئ التالية: عدم ذكر أي رقم إحصائي دون نسبة إلى جهة رسمية؛ عدم ذكر أسماء تجارية أو طرق تعاطٍ؛ عدم استخدام صور أو مواد قد تُفهم على أنها دعوة للتجربة؛ والاكتفاء بلغة الفصحى المباشرة التي تحترم عقل الطالب. وأي رقم ورد في قسم «حقائق موثقة» هو من منظمة الصحة العالمية بتحديث يونيو ٢٠٢٦، وما عدا ذلك من المعلومات فهو وصف عام معتمد على التعريفات المتعارف عليها في التوعية الصحية.</p>
+  </div>
+  <div class="card">
+    <h3>تواصل مع الجماعة</h3>
+    <ul>
+      <li><strong>المدرسة:</strong> مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين — إدارة قنا التعليمية.</li>
+      <li><strong>الإشراف:</strong> الأخصائية الاجتماعية أ/ عزيزة عباس.</li>
+      <li><strong>الأنشطة:</strong> تُعلن مواعيد ندوات الجماعة داخل المدرسة وعلى لوحة الإعلانات.</li>
+    </ul>
+  </div>
 </section>
 </main>
-<footer>
-<p>إعداد: محمد عبدالقادر عبدالسلام عيد 1 / 8 — مصطفي سالم علم الدين السيد 1 / 10</p>
-<p>مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين بقنا — إدارة قنا التعليمية</p>
-<p>تحت إشراف الأخصائي الاجتماعي: أ / عزيزة عباس</p>
-<p>الخط الساخن لعلاج الإدمان مجانًا وفي سرية تامة: 16023</p>
+<section class="panel" id="panel-glossary" role="tabpanel" aria-labelledby="tab-glossary">
+  <div class="section-head">
+    <span class="kicker">مرجع سريع</span>
+    <h2>مصطلحات لازمة لفهم الموضوع</h2>
+  </div>
+  <div class="card">
+    <p>هذه المصطلحات مرتبة ألفبائيًا تقريبًا بحسب الحرف الأول، وكل مصطلح بشرح مبسط باللغة التي نفهمها، مع الإشارة إلى المعنى الدقيق حين يكون لازمًا.</p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h4>الإدمان</h4>
+      <p>حالة صحية مزمنة تتسم بتعاطي مادة أو تكرار سلوك بشكل قهري رغم الأضرار الواضحة، مع صعوبة في التوقف.</p>
+    </div>
+    <div class="card">
+      <h4>الاعتماد</h4>
+      <p>حاجة جسدية أو نفسية للمادة، تظهر بأعراض عند التوقف عنها، وقد توجد قبل أن يصل الأمر إلى صورة الإدمان الكامل.</p>
+    </div>
+    <div class="card">
+      <h4>التحمّل</h4>
+      <p>حاجة الجسم إلى كمية أكبر من المادة للحصول على الأثر نفسه الذي كان يحصل عليه بكمية أقل.</p>
+    </div>
+    <div class="card">
+      <h4>الأعراض الانسحابية</h4>
+      <p>مجموعة أعراض جسدية ونفسية تظهر عند تقليل المادة أو التوقف عنها، مثل القلق والصداع والأرق والتعرق.</p>
+    </div>
+    <div class="card">
+      <h4>الانتكاس</h4>
+      <p>العودة إلى استخدام المادة بعد فترة توقف. يُعد احتمالًا واردًا في مسار التعافي، ويُدار بخطة واضحة لا باللوم.</p>
+    </div>
+    <div class="card">
+      <h4>النيكوتين</h4>
+      <p>المادة الرئيسية المسببة للإدمان في التبغ، تؤثر على المخ وتسبب الاعتماد السريع، وهي ضارة خاصة في سن المراهقة.</p>
+    </div>
+    <div class="card">
+      <h4>القطران</h4>
+      <p>خليط لزج من نواتج احتراق التبغ، يترسب في الجهاز التنفسي ويرتبط بأمراض الرئة والسرطان.</p>
+    </div>
+    <div class="card">
+      <h4>أول أكسيد الكربون</h4>
+      <p>غاز سام ينتج عن الاحتراق غير الكامل، يقلل قدرة الدم على حمل الأكسجين إلى الأعضاء.</p>
+    </div>
+    <div class="card">
+      <h4>الدخان غير المباشر</h4>
+      <p>الدخان الذي يستنشقه غير المدخن من سيجارة شخص آخر أو من بقايا احتراقها، ويسبب أمراضًا حقيقية.</p>
+    </div>
+    <div class="card">
+      <h4>التدخين السلبي</h4>
+      <p>التعرض لدخان الآخرين في البيت أو المدرسة أو المواصلات أو الأماكن المغلقة.</p>
+    </div>
+    <div class="card">
+      <h4>السيجارة الإلكترونية</h4>
+      <p>جهاز يسخّن سائلًا يحتوي غالبًا على النيكوتين ونكهات ومواد أخرى، ويُنتج بخارًا يُستنشق. ليست آمنة.</p>
+    </div>
+    <div class="card">
+      <h4>التبغ المسخّن</h4>
+      <p>منتج يُسخّن التبغ دون حرقه المباشر، ويظل يحتوي على النيكوتين ومواد ضارة.</p>
+    </div>
+    <div class="card">
+      <h4>الشيشة</h4>
+      <p>أداة تدخين تبغ منكّه يمر دخانه عبر الماء، والماء لا يرشّح المواد الضارة.</p>
+    </div>
+    <div class="card">
+      <h4>السعوط</h4>
+      <p>تبغ يُوضع في الأنف أو يُوضع تحت الشفة، ويحتوي على النيكوتين ومواد تسبب أضرارًا للفم والأنف.</p>
+    </div>
+    <div class="card">
+      <h4>المنشّطات</h4>
+      <p>فئة من المواد تزيد اليقظة والنشاط وسرعة ضربات القلب، وقد تسبب قلقًا وأرقًا وتسممًا.</p>
+    </div>
+    <div class="card">
+      <h4>المثبّطات</h4>
+      <p>فئة من المواد تبطئ نشاط الجهاز العصبي، وقد تؤثر على التنفس والوعي عند إساءة الاستخدام.</p>
+    </div>
+    <div class="card">
+      <h4>المهلوسات</h4>
+      <p>مواد تشوّه الإدراك الحسي والزمان والمكان، وقد تسبب نوبات خوف شديدة.</p>
+    </div>
+    <div class="card">
+      <h4>المواد الأفيونية</h4>
+      <p>فئة تشمل مواد طبيعية ومصنعة تُستخدم طبيًا لتسكين الألم الشديد، وخطرها كبير عند الاستخدام بغير إشراف طبي.</p>
+    </div>
+    <div class="card">
+      <h4>الجرعة الزائدة</h4>
+      <p>تناول كمية أكبر من المحتمل، وتسبب أعراضًا خطيرة قد تصل إلى توقف التنفس والوفاة. حالة طارئة تستوجب الإسعاف.</p>
+    </div>
+    <div class="card">
+      <h4>التسمم</h4>
+      <p>تأثير سام للمادة على الجسم، ويظهر بأعراض تختلف باختلاف المادة والكمية.</p>
+    </div>
+    <div class="card">
+      <h4>الذهان</h4>
+      <p>حالة نفسية حادة قد تشمل هلوسات وأوهامًا واختلالًا في الحكم على الواقع، وقد ترتبط ببعض المواد.</p>
+    </div>
+    <div class="card">
+      <h4>القلق</h4>
+      <p>شعور مستمر بالتوتر والخوف قد يصاحبه تسارع في نبض القلب وأعراض جسدية، وقد يزداد مع استخدام المنبهات.</p>
+    </div>
+    <div class="card">
+      <h4>الاكتئاب</h4>
+      <p>حالة نفسية تتسم بحزن مستمر وفقدان المتعة والطاقة، وتحتاج تقييمًا ودعمًا مختصًا.</p>
+    </div>
+    <div class="card">
+      <h4>الأرق</h4>
+      <p>صعوبة في بدء النوم أو الاستمرار فيه، ويظهر كثيرًا في أعراض الانسحاب وفي الإفراط في المنبهات.</p>
+    </div>
+    <div class="card">
+      <h4>الوقاية الأولية</h4>
+      <p>منع البدء من الأساس، بالتعليم والمهارات والبيئة الداعمة.</p>
+    </div>
+    <div class="card">
+      <h4>الوقاية الثانوية</h4>
+      <p>اكتشاف المشكلة مبكرًا والتدخل قبل أن تتفاقم.</p>
+    </div>
+    <div class="card">
+      <h4>الوقاية الثلاثية</h4>
+      <p>التأهيل ومنع الانتكاس بعد بدء العلاج.</p>
+    </div>
+    <div class="card">
+      <h4>عوامل الخطر</h4>
+      <p>ظروف أو سلوكيات تزيد احتمال البدء أو الاستمرار في الاستخدام.</p>
+    </div>
+    <div class="card">
+      <h4>عوامل الحماية</h4>
+      <p>ظروف أو مهارات تقلل هذا الاحتمال، مثل العلاقة الأسرية الداعمة ومهارة الرفض.</p>
+    </div>
+    <div class="card">
+      <h4>مهارة الرفض</h4>
+      <p>القدرة على قول «لا» بوضوح وباحترام، وتغيير مسار الضغط دون خسارة العلاقات.</p>
+    </div>
+    <div class="card">
+      <h4>ضغط الأصدقاء</h4>
+      <p>تأثير مجموعة الأقران على قرار الفرد، وقد يكون إيجابيًا أو سلبيًا.</p>
+    </div>
+    <div class="card">
+      <h4>الوصمة</h4>
+      <p>نظرة اجتماعية سلبية تجعل الشخص يخفي مشكلته ويتردد في طلب المساعدة، وهي عائق حقيقي أمام العلاج.</p>
+    </div>
+    <div class="card">
+      <h4>السرية</h4>
+      <p>ضمان عدم إفشاء معلومات الحالة، وهو شرط أساسي في التعامل مع الطلاب في موضوعات حساسة.</p>
+    </div>
+    <div class="card">
+      <h4>الأخصائي الاجتماعي</h4>
+      <p>المتخصص الذي يستقبل الحالة داخل المدرسة ويقيّمها ويوجهها ويتابعها مع الأسرة والجهات المختصة.</p>
+    </div>
+    <div class="card">
+      <h4>الأخصائي النفسي</h4>
+      <p>المتخصص في التقييم النفسي والدعم العلاجي، ويعمل مع الحالات التي تحتاج تدخلًا نفسيًا.</p>
+    </div>
+    <div class="card">
+      <h4>خط المساعدة</h4>
+      <p>رقم هاتفي رسمي للاستشارة أو طلب العلاج، ويعمل غالبًا بشكل مجاني وسري.</p>
+    </div>
+    <div class="card">
+      <h4>الإبلاغ</h4>
+      <p>إخبار الجهة المختصة عن بيع أو ترويج المواد، وهو إجراء لحماية المجتمع وليس وشاية.</p>
+    </div>
+    <div class="card">
+      <h4>الجماعة المدرسية</h4>
+      <p>تنظيم طلابي داخل المدرسة يعمل على قضية معينة بأنشطة منظمة بإشراف تربوي.</p>
+    </div>
+    <div class="card">
+      <h4>التوعية</h4>
+      <p>تقديم معلومة صحيحة بلغة مفهومة مع خطوة عملية متاحة، دون ترويع ودون تهوين.</p>
+    </div>
+    <div class="card">
+      <h4>المهارات الحياتية</h4>
+      <p>مهارات مثل التواصل والتفكير الناقد وحل المشكلات وإدارة الضغط، وهي أساس الوقاية الحقيقية.</p>
+    </div>
+    <div class="card">
+      <h4>التفكير الناقد</h4>
+      <p>القدرة على فحص المعلومة قبل تصديقها، وعدم اتباع السلوك لمجرد أن الآخرين يفعلونه.</p>
+    </div>
+    <div class="card">
+      <h4>احترام الذات</h4>
+      <p>تقدير الشخص لنفسه ولحدوده، وهو من أقوى ما يحمي من الاستجابة لضغط الأقران.</p>
+    </div>
+    <div class="card">
+      <h4>الروتين الصحي</h4>
+      <p>نوم منتظم، وغذاء متوازن، ونشاط بدني، ووقت للترفيه، وهي أركان تحمي الصحة النفسية.</p>
+    </div>
+    <div class="card">
+      <h4>البدائل</h4>
+      <p>أنشطة إيجابية تشغل وقت الطالب وتمنحه معنى وإنجازًا، مثل الرياضة والفن والخدمة المجتمعية.</p>
+    </div>
+    <div class="card">
+      <h4>القدوة</h4>
+      <p>الشخص الذي يُحتذى سلوكه، ومن أقوى عوامل التشكيل في سن المراهقة، سواء كان إيجابيًا أو سلبيًا.</p>
+    </div>
+    <div class="card">
+      <h4>الوسائط الرقمية</h4>
+      <p>المحتوى الذي يراه الطالب على المنصات، وقد يزين التدخين أو يقدم معلومات مغلوطة.</p>
+    </div>
+    <div class="card">
+      <h4>التحقق من المصدر</h4>
+      <p>التأكد من أن المعلومة الصحية صادرة من جهة رسمية قبل نشرها أو الاعتماد عليها.</p>
+    </div>
+    <div class="card">
+      <h4>الإحصائية</h4>
+      <p>رقم يصف ظاهرة في مجتمع معين وفي زمن معين، ولا يجوز استخدامه دون ذكر مصدره وسنته.</p>
+    </div>
+    <div class="card">
+      <h4>الحملة التوعوية</h4>
+      <p>سلسلة أنشطة مترابطة حول رسالة واحدة، وتكون أنجح من نشاط منفرد.</p>
+    </div>
+    <div class="card">
+      <h4>المطوية</h4>
+      <p>مادة مطبوعة صغيرة تُطوى على شكل أقسام، وتُستخدم لتوصيل رسالة قصيرة مركزة.</p>
+    </div>
+    <div class="card">
+      <h4>الملصق</h4>
+      <p>ورقة توعوية تُعلق في مكان ظاهر، ووظيفتها التذكير السريع برسالة واحدة.</p>
+    </div>
+    <div class="card">
+      <h4>البطاقة التوعوية</h4>
+      <p>بطاقة صغيرة تُوزع على الطلاب، تحمل رقمًا أو رسالة قصيرة يمكن حملها والاحتفاظ بها.</p>
+    </div>
+    <div class="card">
+      <h4>العرض التقديمي</h4>
+      <p>عرض منظم بالشرائح يشرح فكرة المشروع أمام لجنة أو جمهور، ويعتمد على وضوح الفكرة لا على كثرة الكلام.</p>
+    </div>
+    <div class="card">
+      <h4>ملف الإنجاز</h4>
+      <p>ملف يجمع وثائق الأنشطة والصور والتقارير لإثبات ما تم تنفيذه فعليًا.</p>
+    </div>
+    <div class="card">
+      <h4>التوثيق</h4>
+      <p>تسجيل الأنشطة بالصور والتواريخ والأسماء، وهو ما يجعل الإنجاز قابلًا للإثبات.</p>
+    </div>
+    <div class="card">
+      <h4>المؤشر</h4>
+      <p>علامة قابلة للملاحظة تدل على وجود شيء ما، مثل تغيّر الحضور أو التركيز، ولا تُعد دليلًا قاطعًا وحدها.</p>
+    </div>
+    <div class="card">
+      <h4>التدخل المبكر</h4>
+      <p>التصرف السريع عند أول علامة خطر، وهو أنجح من الانتظار حتى تتضح المشكلة.</p>
+    </div>
+    <div class="card">
+      <h4>التحويل</h4>
+      <p>إرسال الحالة إلى جهة مختصة أكثر تخصصًا، ويكون بموافقة واضحة ووفق إجراءات منظمة.</p>
+    </div>
+    <div class="card">
+      <h4>خطة المتابعة</h4>
+      <p>خطوات محددة وتواريخ للتحقق من تحسن الحالة، ومنعًا لضياعها بين الإجراءات.</p>
+    </div>
+    <div class="card">
+      <h4>بيئة خالية من التدخين</h4>
+      <p>سياسة تمنع التدخين في كل مرافق المدرسة، وتحمي غير المدخنين، وتُعد رسالة سلوكية واضحة.</p>
+    </div>
+    <div class="card">
+      <h4>القدوة المؤسسية</h4>
+      <p>أن تلتزم المدرسة وأسرتها بالقواعد نفسها التي تطلبها من الطلاب.</p>
+    </div>
+    <div class="card">
+      <h4>الشراكة المجتمعية</h4>
+      <p>تعاون المدرسة مع جهات رسمية ومجتمعية لتقديم خدمات وأنشطة لا تستطيع المدرسة تقديمها وحدها.</p>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-myths" role="tabpanel" aria-labelledby="tab-myths">
+  <div class="section-head">
+    <span class="kicker">تصحيح معلومات</span>
+    <h2>شائعة وحقيقتها</h2>
+  </div>
+  <div class="card note">
+    <p>أكثر ما يوقع الطالب في التجربة ليس الجهل الكامل، بل نصف معلومة. في هذا القسم نضع الشائعة كما تُقال بين الطلاب، ثم الحقيقة كما تقولها المصادر الرسمية، بلغة مباشرة.</p>
+  </div>
+  <table>
+    <caption>الشائعات الأكثر تكرارًا بين طلاب المرحلة الثانوية</caption>
+    <thead><tr><th>الشائعة</th><th>الحقيقة</th></tr></thead>
+    <tbody>
+      <tr><td>«سيجارة واحدة مش هتعمل حاجة»</td><td>لا يوجد مستوى آمن من التعرض للتبغ، كما تقول منظمة الصحة العالمية. والسيجارة الأولى هي بداية احتمال الاعتياد، لا حدث عابر.</td></tr>
+      <tr><td>«السيجارة الإلكترونية آمنة لأنها بخار ماء»</td><td>البخار يحتوي على النيكوتين ومواد أخرى، والنيكوتين شديد الإدمان ويؤثر على نمو المخ في سن المراهقة.</td></tr>
+      <tr><td>«الشيشة أقل ضررًا»</td><td>جلسة الشيشة قد تُدخل كمية كبيرة من الدخان، والماء لا يرشّح المواد الضارة.</td></tr>
+      <tr><td>«التبغ المسخّن بديل صحي»</td><td>هو تبغ يحتوي على النيكوتين ومواد ضارة، ولا يُعد بديلًا آمنًا.</td></tr>
+      <tr><td>«الخفيف أقل خطرًا»</td><td>وصف «خفيف» أو «ناعم» تسويقي، وقد يدفع للاستنشاق الأعمق لتعويض النيكوتين.</td></tr>
+      <tr><td>«أنا بوظّف مزاجي بالتدخين»</td><td>النيكوتين يسبب توترًا عند نقصه، فيبدو التدخين مهدئًا لأنه يزيل توترًا سببه هو نفسه.</td></tr>
+      <tr><td>«لو بطلت هتخن»</td><td>زيادة الوزن محتملة عند البعض لكنها محدودة ويمكن إدارتها بالغذاء والحركة، وخطر التدخين أكبر بكثير.</td></tr>
+      <tr><td>«الإقلاع محتاج إرادة حديدية بس»</td><td>الإرادة بداية، لكن الدعم النفسي والطبي يرفع فرص النجاح كثيرًا، وطلب المساعدة ليس ضعفًا.</td></tr>
+      <tr><td>«مرة واحدة مش هتخليّني مدمن»</td><td>لا أحد يستطيع ضمان ذلك. الخطر يعتمد على المادة والجرعة والتكرار والاستعداد الفردي.</td></tr>
+      <tr><td>«اللي بيجرب حشيش مش هيوصل لحاجة أكبر»</td><td>القنّب ليس بوابة حتمية، لكنه ليس آمنًا أيضًا، وقد يبدأ الاعتياد على تغيير الحالة المزاجية بالمادة.</td></tr>
+      <tr><td>«المواد بتنحي النوم والقلق»</td><td>قد تخفف الشعور مؤقتًا، لكنها تفسد جودة النوم وتزيد القلق على المدى الأطول.</td></tr>
+      <tr><td>«المدمن ضعيف الشخصية»</td><td>الإدمان يصيب شخصيات مختلفة، وهو حالة صحية تحتاج علاجًا، والوصمة تمنع الناس من طلب المساعدة.</td></tr>
+      <tr><td>«مينفعش أتكلم مع حد في المدرسة»</td><td>الأخصائي الاجتماعي موجود لهذا الغرض، والتعامل يكون بسرية وباحترام.</td></tr>
+      <tr><td>«الإبلاغ وشاية»</td><td>الإبلاغ عن ترويج المواد حماية للطلاب، وقد يكون سببًا في إنقاذ زميل من طريق طويل.</td></tr>
+      <tr><td>«اللي بيبيعوا مواد بيبيعوا للكبار بس»</td><td>الترويج يستهدف أحيانًا الطلاب أنفسهم، ولهذا توجد إجراءات مدرسية واضحة للتعامل معه.</td></tr>
+      <tr><td>«الدخان غير المباشر مجرد رائحة»</td><td>هو دخان حقيقي يسبب أمراضًا، وترتبط به وفيات بين غير المدخنين وفق منظمة الصحة العالمية.</td></tr>
+      <tr><td>«المرة الأخيرة دائمًا ممكنة»</td><td>كل محاولة إقلاع تُحسب، لكن الاعتماد على «مرة أخيرة» دون خطة ودعم يقلل فرص النجاح.</td></tr>
+      <tr><td>«التوعية مبالغة»</td><td>المعلومات في هذا الموقع منسوبة إلى مصادرها، ويمكن لأي طالب التحقق منها بنفسه.</td></tr>
+      <tr><td>«الرياضة بتصلّح كل حاجة مع التدخين»</td><td>الرياضة مفيدة جدًا لكنها لا تلغي أثر الدخان على الرئة والقلب.</td></tr>
+      <tr><td>«الأدوية اللي الدكتور بيوصفها آمنة دايمًا»</td><td>الأدوية آمنة عند استخدامها كما وُصفت، وإساءة استخدامها أو مشاركتها مع الآخرين خطر حقيقي.</td></tr>
+      <tr><td>«اللي مش بيبان عليه حاجة يبقى مش بيتعاطى»</td><td>كثير من الحالات لا تظهر عليها علامات واضحة في البداية، ولهذا يهم التدخل المبكر.</td></tr>
+      <tr><td>«الشاي والقهوة زي المخدرات»</td><td>المنبهات ليست من المخدرات، لكن الإفراط فيها يسبب خفقانًا وأرقًا وتوترًا ويحتاج تنظيمًا.</td></tr>
+      <tr><td>«الانسحاب خطير ولازم يتوقف فجأة»</td><td>بعض حالات الانسحاب تحتاج إشرافًا طبيًا، ولهذا يُنصح دائمًا بطلب المشورة قبل التوقف في الحالات الشديدة.</td></tr>
+      <tr><td>«الطالب اللي بيبلغ بيتعرض للخطر»</td><td>يمكن الإبلاغ بسرية عبر الأرقام الرسمية أو عبر الأخصائي الاجتماعي، وحماية المبلّغ جزء من الإجراء.</td></tr>
+      <tr><td>«الأسرة لو عرفت هتوقف كل حاجة بالعنف»</td><td>العنف يزيد المشكلة، والمسار الصحيح هو الحوار ثم الاستعانة بمختص.</td></tr>
+      <tr><td>«التوعية لازم تكون بالخوف»</td><td>الخوف وحده لا يبني سلوكًا، والمهارة والمعلومة والبديل هي ما يبني قرارًا ثابتًا.</td></tr>
+      <tr><td>«المواد بتنفع في المذاكرة»</td><td>بعض المنبهات تعطي يقظة قصيرة ثم تتبعها هبوط في التركيز والذاكرة، والنوم الكافي أنفع للمذاكرة.</td></tr>
+      <tr><td>«مفيش حد بيتعافى»</td><td>التعافي واقع وموثق، ويحتاج مسارًا وخطة ودعمًا مستمرًا.</td></tr>
+      <tr><td>«اللي بيبطل مرة وبيرجع يبقى فشل»</td><td>الانتكاس جزء من مسار كثيرين، والمهم العودة للخطة بسرعة لا جلد الذات.</td></tr>
+      <tr><td>«الكلام عن المخاطر بيخلي الطلاب يجربوا»</td><td>التوعية الصحيحة تقلل التجربة لأنها تعطي معلومة ومهارة وبديلًا، لا مجرد تحذير.</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="panel" id="panel-faq2" role="tabpanel" aria-labelledby="tab-faq2">
+  <div class="section-head">
+    <span class="kicker">أسئلة الطلاب</span>
+    <h2>أسئلة إضافية بإجابات مباشرة</h2>
+  </div>
+  <div class="accordion" id="faq2-accordion">
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-0" id="faq2-btn-0">
+        <span>أنا في أولى ثانوي وحاسس إني محتاج أعرف أبدأ منين</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-0" role="region" aria-labelledby="faq2-btn-0">
+        <p>ابدأ بثلاث خطوات: اقرأ قسم «العلامات والأعراض» لتعرف ما يجب أن تنتبه له، واحفظ رقم 16023 في هاتفك، واتكلم مع الأخصائي الاجتماعي في المدرسة في أول فرصة. هذه الخطوات لا تلزمك بشيء وتضعك في موضع أفضل.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-1" id="faq2-btn-1">
+        <span>أنا مش بدخّن، لكن كل أصحابي بيدخنوا وأنا بستنشق دخانهم</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-1" role="region" aria-labelledby="faq2-btn-1">
+        <p>أنت معرض للدخان غير المباشر، وهو خطر حقيقي. اطلب منهم التدخين في مكان مفتوح بعيد عنك، وابتعد أنت عن المكان المغلق، وتكلم في الموضوع مع الأخصائي الاجتماعي إن كان الأمر متكررًا داخل المدرسة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-2" id="faq2-btn-2">
+        <span>هل ممكن أعرف إن صديقي بياخد مواد من غير ما أشوفه؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-2" role="region" aria-labelledby="faq2-btn-2">
+        <p>لا يوجد اختبار بصري مؤكد. لكن تغيّر النوم والمزاج والمصروف والصحبة والتركيز في وقت واحد إشارات تستحق انتباهًا هادئًا. لا تحقق معه كأنك محقق، بل اسأل بصدق واعرض المساندة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-3" id="faq2-btn-3">
+        <span>أخويا الصغير بدأ يدخّن وأنا خايف أقول لأهلي</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-3" role="region" aria-labelledby="faq2-btn-3">
+        <p>الإخفاء ليس حماية. تحدث مع أخيك أولًا بلا تهديد، واعرض عليه أن تذهبا معًا للأخصائي الاجتماعي أو للطبيب، واتفقا على موعد للخطوة التالية. وإن استمر الأمر أو زاد، فالحديث مع أحد الوالدين ضروري لحمايته.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-4" id="faq2-btn-4">
+        <span>هل الرياضة تمنع أضرار التدخين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-4" role="region" aria-labelledby="faq2-btn-4">
+        <p>الرياضة تحسن اللياقة والصحة النفسية، لكنها لا تحمي الرئة من الدخان ولا تلغي خطر السرطان وأمراض القلب. أفضل ما يمكن فعله للرياضي هو عدم البدء أصلًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-5" id="faq2-btn-5">
+        <span>هل ممكن أطلب مساعدة من غير ما أقول اسمي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-5" role="region" aria-labelledby="faq2-btn-5">
+        <p>خط المساعدة الرسمي يعمل في سرية، ويمكنك أن تشرح المشكلة دون ذكر اسمك الكامل. المهم أن تعطي معلومات كافية تساعد على تقديم المشورة الصحيحة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-6" id="faq2-btn-6">
+        <span>أنا عايز أبطل بس بخاف من الأعراض</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-6" role="region" aria-labelledby="faq2-btn-6">
+        <p>الخوف مشروع، ولهذا يوجد دعم. اطلب مشورة طبية قبل التوقف إذا كانت الكمية كبيرة، لأن بعض الأعراض تحتاج إشرافًا. وفي الحالات المتوسطة، الاستعداد الجيد والنوم والحركة والدعم النفسي تجعل البداية أسهل.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-7" id="faq2-btn-7">
+        <span>هل الأهل لازم يعرفوا لو طلبت مساعدة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-7" role="region" aria-labelledby="faq2-btn-7">
+        <p>يعتمد على عمرك وعلى درجة الخطر. في الحالات التي فيها خطر على الحياة، تُبلغ الأسرة أو الجهة المختصة لحمايتك. وفي غير ذلك، تكون الأولوية لسرية الطالب مع تشجيعه على إشراك أسرته بدعم من الأخصائي.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-8" id="faq2-btn-8">
+        <span>زميلي بيبيع مواد في المدرسة وأنا خايف أتكلم</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-8" role="region" aria-labelledby="faq2-btn-8">
+        <p>الخوف مفهوم، لكن السكوت يجعل الخطر يتسع. الإبلاغ يمكن أن يكون عبر الأخصائي الاجتماعي أو إدارة المدرسة أو الرقم الرسمي، ويمكن أن يكون بسرية. حماية الطلاب من الترويج مسؤولية مشتركة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-9" id="faq2-btn-9">
+        <span>هل الوقاية مسؤولية المدرسة بس؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-9" role="region" aria-labelledby="faq2-btn-9">
+        <p>لا. الوقاية مسؤولية مشتركة بين الأسرة والمدرسة والطالب نفسه والمجتمع والجهات الرسمية. وإذا تخلى طرف واحد عنها، يضعف أثر الباقي.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-10" id="faq2-btn-10">
+        <span>ماذا أفعل لو صديقي فقد وعيه بعد تعاطي مادة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-10" role="region" aria-labelledby="faq2-btn-10">
+        <p>اتصل بالإسعاف 123 فورًا، ولا تؤخّر الاتصال خوفًا من العقاب، فالحياة أولًا. اتبع توجيهات المسعف، وضع الشخص في وضعية آمنة إن أمكن، ولا تتركه وحده. وحاول معرفة نوع المادة لتخبر المسعف.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-11" id="faq2-btn-11">
+        <span>هل الإقلاع يسبب مشاكل نفسية؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-11" role="region" aria-labelledby="faq2-btn-11">
+        <p>قد تظهر تقلبات مزاج وقلق وأرق مؤقتًا، وهي أعراض معروفة تزول تدريجيًا مع الدعم. من لديه تاريخ اكتئاب أو قلق يحتاج خطة أدق مع مختص.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-12" id="faq2-btn-12">
+        <span>هل التدخين يقلل الخصوبة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-12" role="region" aria-labelledby="faq2-btn-12">
+        <p>تربط منظمة الصحة العالمية بين التبغ وضعف الخصوبة ضمن قائمة الأضرار التي يسببها. وهذا سبب مهم للتفكير مبكرًا، لأن أثره قد يظهر في سن متأخرة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-13" id="faq2-btn-13">
+        <span>كيف أتعامل مع ضغط الأصحاب في المدرسة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-13" role="region" aria-labelledby="faq2-btn-13">
+        <p>حدد مسبقًا جملة رفض قصيرة تعرفها وتحفظها، واتفق مع صديق يشاركك القرار، وابتعد عن الأماكن التي يحدث فيها الضغط، وتذكر أن من يسخر من قرارك ليس صديقًا حقيقيًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-14" id="faq2-btn-14">
+        <span>هل السجائر بتقلل التوتر فعلًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-14" role="region" aria-labelledby="faq2-btn-14">
+        <p>تشعر بالراحة لدقائق لأن النيكوتين يزيل توترًا سببه نقص النيكوتين نفسه. أي أن السيجارة تعالج مشكلة صنعتها. وطرق إدارة التوتر الحقيقية هي النوم والحركة والتنفس والحديث مع شخص موثوق.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-15" id="faq2-btn-15">
+        <span>هل التوعية بتخلي الطلاب يجربوا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-15" role="region" aria-labelledby="faq2-btn-15">
+        <p>التوعية القائمة على المعلومة الدقيقة والمهارة والبديل تقلل التجربة، أما التحذير المجرد بلا بديل فيقلّ أثره. ولهذا نركز في هذا الموقع على «ماذا أفعل» لا على «لا تفعل» فقط.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-16" id="faq2-btn-16">
+        <span>أنا مدخّن من سنة وعايز أبطل قبل الامتحانات</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-16" role="region" aria-labelledby="faq2-btn-16">
+        <p>التوقيت جيد، لكن لا تربط الإقلاع بنتيجة الامتحان. ابدأ بخطة بسيطة: حدد يومًا، أخبر شخصًا يدعمك، أزل أدوات التدخين من محيطك، واطلب مشورة. وقدّر أن الأعراض الأولى قد تؤثر على التركيز أيامًا قليلة، فخطط لها.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-17" id="faq2-btn-17">
+        <span>هل الأكل الصحي بيعالج أثر التدخين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-17" role="region" aria-labelledby="faq2-btn-17">
+        <p>لا يعالجه، لكنه يدعم صحة الجسم عمومًا. والأهم هو وقف التعرض للدخان، ثم بناء نمط حياة صحي.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-18" id="faq2-btn-18">
+        <span>هل ممكن الجماعة تساعدني أتكلم مع أهلي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-18" role="region" aria-labelledby="faq2-btn-18">
+        <p>نعم. الأخصائي الاجتماعي يمكنه أن يكون وسيطًا في الحوار بين الطالب وأسرته، وأن يشرح الموقف بلغة تحمي الطالب وتشرك الأسرة بلا صدام.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="faq2-panel-19" id="faq2-btn-19">
+        <span>إزاي أعرف إن المعلومة اللي على السوشيال ميديا صح؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="faq2-panel-19" role="region" aria-labelledby="faq2-btn-19">
+        <p>انظر إلى المصدر: هل هو جهة صحية رسمية أم حساب مجهول؟ وهل يذكر رقمًا بمصدره؟ وهل يعتمد على التخويف أم يقدم معلومة وخطوة؟ ارجع إلى قسم «المصادر» في هذا الموقع، وإلى المواقع الرسمية المذكورة فيه.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-family" role="tabpanel" aria-labelledby="tab-family">
+  <div class="section-head">
+    <span class="kicker">دليل مختصر</span>
+    <h2>دليل الأسرة: كيف تحمي ابنك في المرحلة الثانوية</h2>
+  </div>
+  <div class="card">
+    <p>هذا الدليل موجه لولي الأمر. الفكرة الأساسية فيه أن الحماية تبدأ قبل المشكلة، وتستمر بعدها، وأن العلاقة الجيدة بين الأب أو الأم وابنه هي أقوى أداة وقاية يمكن أن يمتلكها بيت.</p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>قبل أي مشكلة: بناء العلاقة</h3>
+      <ul>
+        <li>خصص وقتًا ثابتًا للحوار اليومي ولو عشر دقائق، بلا استجواب.</li>
+        <li>اسأل عن يومه وعن أصدقائه وعن أشياء يحبها، لا عن الدرجات فقط.</li>
+        <li>استمع كاملًا قبل أن تقدم نصيحة، فابنك يحتاج من يسمعه أكثر ممن يصححه.</li>
+        <li>لا تسخر من مخاوفه الصغيرة، فهي عنده كبيرة.</li>
+        <li>كن قدوة: لا تدخن أمامه، واشرح له إن كنت تحاول الإقلاع.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>الانتباه المبكر دون تجسس</h3>
+      <ul>
+        <li>لاحظ تغيّر النوم والمزاج والمصروف والصحبة، لا تغيّر الدرجات وحده.</li>
+        <li>تحدث عند أول علامة هادئة، ولا تنتظر تراكم العلامات.</li>
+        <li>احترم خصوصيته في الحدود المعقولة، فالتجسس يهدم الثقة.</li>
+        <li>لا تتهمه بالنفاق أو الكذب قبل أن تسمع تفسيره.</li>
+        <li>اعرف أسماء أصدقائه وأماكن تواجده المعتادة ووقت عودته.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>إذا اكتشفت أنه يدخّن</h3>
+      <ul>
+        <li>اختر وقتًا هادئًا بعيدًا عن الإخوة، وابدأ بالقلق لا بالاتهام.</li>
+        <li>قل ما تشعر به: «أنا خايف عليك»، بدلًا من «أنت بتخرب بيتك».</li>
+        <li>اسأله عن الأسباب، فالبدء غالبًا له سبب يمكن معالجته.</li>
+        <li>اتفقا على خطة واضحة: موعد للمتابعة، ومساندة في الأوقات الصعبة.</li>
+        <li>اطلب مساعدة مختص إن كان الاستخدام كبيرًا أو مصحوبًا بأعراض.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>إذا اكتشفت أنه يتعاطى</h3>
+      <ul>
+        <li>لا تصرخ ولا تعاقب بعنف، فالعنف يدفع للاختباء ويزيد الخطر.</li>
+        <li>لا تحاول سحب المادة منه بالقوة، وخاصة إن كان في حالة غير طبيعية.</li>
+        <li>اتصل بخط المساعدة 16023 لطلب المشورة، أو اذهب لطبيب أو مستشفى مختص.</li>
+        <li>احمِ حياته أولًا: في حالة تسمم أو ضيق نفس اتصل بالإسعاف 123.</li>
+        <li>أشرك المدرسة والأخصائي الاجتماعي في خطة المتابعة.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>ما يجب تجنّبه</h3>
+      <ul>
+        <li>التهديد بالطرد من المنزل أو بترك الدراسة كوسيلة ضغط.</li>
+        <li>إعلان المشكلة أمام الأقارب أو الجيران.</li>
+        <li>المقارنة بالأخوة أو بأبناء الجيران.</li>
+        <li>الوعود الكبيرة بلا خطة قابلة للتنفيذ.</li>
+        <li>إنكار المشكلة بحجة أن «كل الشباب بيعملوا كده».</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>كيف تساعد في التعافي</h3>
+      <ul>
+        <li>احترم مسار العلاج ولا تتوقع نتيجة في أسبوع.</li>
+        <li>راقب علامات الانتكاس وتحدث عنها بهدوء بدل الصمت.</li>
+        <li>شجّعه على الرياضة والأنشطة والعمل التطوعي.</li>
+        <li>أعد بناء الثقة تدريجيًا بمواقف صغيرة يمكن الوفاء بها.</li>
+        <li>اهتم بصحتك النفسية أيضًا، فدعم الأسرة يحتاج طاقة.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-teacher" role="tabpanel" aria-labelledby="tab-teacher">
+  <div class="section-head">
+    <span class="kicker">دليل مختصر</span>
+    <h2>دليل المعلم: عشرون فكرة صفية</h2>
+  </div>
+  <div class="card note">
+    <p>لا تحتاج إلى حصة كاملة عن المخدرات لتؤدي دورًا وقائيًا. خمس دقائق في بداية الحصة، مرة كل أسبوعين، مع لغة محترمة وأمثلة واقعية، تصنع فرقًا أكبر مما يتوقع كثيرون.</p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h4>سؤال افتتاحي</h4>
+      <p>ابدأ الحصة بسؤال: «إيه أصعب حاجة لو حد قالك جرب؟» وناقش إجابات الطلاب في دقيقتين.</p>
+    </div>
+    <div class="card">
+      <h4>معلومة واحدة</h4>
+      <p>اعرض معلومة واحدة موثقة من قسم «حقائق موثقة» ولا تُكثر، فالمعلومة القليلة تُحفظ.</p>
+    </div>
+    <div class="card">
+      <h4>ربط بالمنهج</h4>
+      <p>اربط الموضوع بمادة الدرس: الأحياء في أثر النيكوتين، الكيمياء في الاحتراق، اللغة العربية في الحوار والإقناع.</p>
+    </div>
+    <div class="card">
+      <h4>مهارة الرفض</h4>
+      <p>اطلب من الطلاب كتابة جملة رفض قصيرة، ثم تدريبها في أزواج لمدة دقيقتين.</p>
+    </div>
+    <div class="card">
+      <h4>تحليل إعلان</h4>
+      <p>اعرض إعلانًا أو مشهدًا دراميًا يظهر فيه التدخين، واسأل: ما الذي لم يظهر في هذا المشهد؟</p>
+    </div>
+    <div class="card">
+      <h4>قصة بلا أسماء</h4>
+      <p>احكِ موقفًا حقيقيًا بلا أسماء عن أثر التدخين على طالب، ثم اسأل عن الدرس المستفاد.</p>
+    </div>
+    <div class="card">
+      <h4>تصحيح شائعة</h4>
+      <p>اختر شائعة من قسم «شائعة وحقيقتها» واطلب من الطلاب تصحيحها بأنفسهم.</p>
+    </div>
+    <div class="card">
+      <h4>الرياضة والتنفس</h4>
+      <p>جرب تمرين تنفس قصير في بداية الحصة، واشرح علاقته بإدارة التوتر.</p>
+    </div>
+    <div class="card">
+      <h4>قائمة بدائل</h4>
+      <p>اطلب من كل طالب كتابة ثلاث بدائل يفعلها بدل التدخين عند الضغط.</p>
+    </div>
+    <div class="card">
+      <h4>لغة إيجابية</h4>
+      <p>استبدل «أنتم بتضيعوا مستقبلكم» بـ«إيه اللي يخليك أقوى من الضغط؟»</p>
+    </div>
+    <div class="card">
+      <h4>التوثيق</h4>
+      <p>شجع الطلاب على تصوير أنشطة الجماعة، فالتوثيق يبني شعور الإنجاز.</p>
+    </div>
+    <div class="card">
+      <h4>دعوة مختص</h4>
+      <p>نسّق مع الأخصائي الاجتماعي لاستضافة متحدث في حصة النشاط مرة كل شهر.</p>
+    </div>
+    <div class="card">
+      <h4>ملاحظة فردية</h4>
+      <p>انتبه للطالب الذي تغيّر فجأة، وتحدث معه على انفراد بلا اتهام، ثم حوّل الحالة للأخصائي.</p>
+    </div>
+    <div class="card">
+      <h4>عدم السخرية</h4>
+      <p>لا تجعل الطالب المدخن مادة للسخرية أمام الفصل، فالسخرية تغلق باب الإصلاح.</p>
+    </div>
+    <div class="card">
+      <h4>قدوة السلوك</h4>
+      <p>لا تدخن في محيط المدرسة، فالتناقض بين القول والفعل يهدم الرسالة.</p>
+    </div>
+    <div class="card">
+      <h4>نشاط كتابي</h4>
+      <p>اطلب مقالًا قصيرًا بعنوان «رسالة إلى زميل يفكر في التجربة».</p>
+    </div>
+    <div class="card">
+      <h4>مسابقة صفية</h4>
+      <p>اعمل مسابقة أسئلة قصيرة حول المعلومات الصحية في نهاية الشهر.</p>
+    </div>
+    <div class="card">
+      <h4>دور الأسر</h4>
+      <p>أرسل رسالة قصيرة لأولياء الأمور في بداية كل شهر بمعلومة واحدة فقط.</p>
+    </div>
+    <div class="card">
+      <h4>الربط بالأرقام</h4>
+      <p>اكتب رقم 16023 على السبورة مرة واحدة، واشرح متى يُستخدم.</p>
+    </div>
+    <div class="card">
+      <h4>متابعة الأثر</h4>
+      <p>قِس أثر النشاط بسؤال بسيط قبل وبعد، وشارك النتيجة مع الجماعة.</p>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-body" role="tabpanel" aria-labelledby="tab-body">
+  <div class="section-head">
+    <span class="kicker">تفصيل علمي</span>
+    <h2>أثر التبغ على أجهزة الجسم</h2>
+  </div>
+  <div class="card">
+    <p>تذكر منظمة الصحة العالمية أن التبغ يضر تقريبًا كل عضو في الجسم. والجدول التالي يوضح الأجهزة والأعضاء التي تتأثر، مع وصف مبسط للأثر، دون أرقام لا نستطيع نسبتها إلى مصدرها.</p>
+  </div>
+  <table>
+    <caption>خريطة الأثر على أجهزة الجسم</caption>
+    <thead><tr><th>الجهاز أو العضو</th><th>الأثر</th><th>ملاحظة توعوية</th></tr></thead>
+    <tbody>
+      <tr><td><strong>الرئة والمجاري التنفسية</strong></td><td>التهاب مزمن، ضيق نفس، سعال دائم، وزيادة خطر السرطان وأمراض الرئة المزمنة.</td><td>الأثر يبدأ مبكرًا حتى لو لم يشعر الطالب به.</td></tr>
+      <tr><td><strong>القلب والشرايين</strong></td><td>تصلب الشرايين، ارتفاع ضغط الدم، زيادة خطر الجلطات والنوبات القلبية.</td><td>أمراض القلب من أهم أسباب الوفاة المرتبطة بالتبغ.</td></tr>
+      <tr><td><strong>المخ والأعصاب</strong></td><td>تأثير النيكوتين على دوائر المكافأة، وزيادة خطر الجلطة الدماغية.</td><td>في سن المراهقة يتأثر نمو المخ بالذات.</td></tr>
+      <tr><td><strong>الفم والأسنان واللثة</strong></td><td>اصفرار الأسنان، التهاب اللثة، رائحة النفس، وزيادة خطر سرطانات الفم.</td><td>أسرع أثر يمكن ملاحظته اجتماعيًا.</td></tr>
+      <tr><td><strong>الحلق والحنجرة</strong></td><td>التهاب متكرر وبحّة في الصوت وزيادة خطر السرطان.</td><td>يصيب الطلاب الذين يستخدمون الشيشة بشكل خاص.</td></tr>
+      <tr><td><strong>المعدة والأمعاء</strong></td><td>حرقة متكررة، ارتجاع، وزيادة خطر بعض القرح والسرطانات.</td><td>الدخان يُبلع مع اللعاب ويصل إلى الجهاز الهضمي.</td></tr>
+      <tr><td><strong>الكبد والبنكرياس</strong></td><td>زيادة خطر بعض الأمراض والسرطانات المرتبطة بالتبغ.</td><td>أثر لا يُلاحظ إلا بعد سنوات.</td></tr>
+      <tr><td><strong>الكلى والمثانة</strong></td><td>زيادة خطر سرطانات المسالك البولية.</td><td>من الأسباب الأقل شهرة بين الطلاب.</td></tr>
+      <tr><td><strong>العظام</strong></td><td>ضعف كثافة العظام وزيادة خطر الكسور مع التقدم في العمر.</td><td>يظهر أثره على المدى الطويل.</td></tr>
+      <tr><td><strong>الخصوبة</strong></td><td>ضعف الخصوبة عند الرجال والنساء، وفق ما تذكره منظمة الصحة العالمية.</td><td>سبب وجيه للتفكير مبكرًا.</td></tr>
+      <tr><td><strong>المناعة</strong></td><td>ضعف مقاومة الجسم للعدوى، وشفاء أبطأ للجروح.</td><td>يظهر في تكرار الإصابة بنزلات البرد والالتهابات.</td></tr>
+      <tr><td><strong>الجلد والشعر</strong></td><td>شيخوخة مبكرة للجلد، وتراجع في صحة الشعر.</td><td>أثر تجميلي يقلق كثيرًا من الطلاب.</td></tr>
+      <tr><td><strong>النوم</strong></td><td>اضطراب في جودة النوم بسبب النيكوتين المنبّه.</td><td>قلة النوم تضرب التركيز والتحصيل.</td></tr>
+      <tr><td><strong>الصحة النفسية</strong></td><td>زيادة القلق والتوتر عند نقص النيكوتين، وتقلب المزاج.</td><td>التدخين يزيد المشكلة التي يظن أنها تحلها.</td></tr>
+    </tbody>
+  </table>
+  <div class="section-head">
+    <span class="kicker">أعراض معروفة</span>
+    <h2>ما يحدث عند التوقف عن النيكوتين</h2>
+  </div>
+  <div class="card warn">
+    <p>هذه الأعراض شائعة عند التوقف، وهي في الغالب مؤقتة وتزول تدريجيًا. ووجودها ليس سببًا للعودة، بل سبب لطلب الدعم. وفي الحالات الشديدة أو عند وجود أمراض مزمنة، يُنصح بمشورة طبية قبل التوقف.</p>
+  </div>
+  <table>
+    <thead><tr><th>العرض</th><th>ما يعنيه</th><th>ما يساعد</th></tr></thead>
+    <tbody>
+      <tr><td><strong>الرغبة الملحّة في التدخين</strong></td><td>إشارة المخ إلى النيكوتين، وتأتي في موجات قصيرة.</td><td>تأجيل القرار خمس دقائق، وشرب ماء، وتغيير المكان.</td></tr>
+      <tr><td><strong>العصبية وتقلب المزاج</strong></td><td>تكيّف الجهاز العصبي مع غياب المادة.</td><td>نوم كافٍ، وتقليل الكافيين، وتحدث مع شخص داعم.</td></tr>
+      <tr><td><strong>صعوبة التركيز</strong></td><td>أثر مؤقت في الأيام الأولى.</td><td>جلسات مذاكرة أقصر مع فواصل، وتقليل المشتتات.</td></tr>
+      <tr><td><strong>الصداع</strong></td><td>شائع في الأيام الأولى.</td><td>ماء كافٍ، وراحة، ومسكن عند الحاجة بمشورة.</td></tr>
+      <tr><td><strong>زيادة الشهية</strong></td><td>شائع، ويمكن إدارته.</td><td>وجبات منتظمة، وخضار وفاكهة، وحركة يومية.</td></tr>
+      <tr><td><strong>اضطراب النوم</strong></td><td>قد يزيد في البداية.</td><td>روتين نوم ثابت، وتقليل الشاشات ليلًا.</td></tr>
+      <tr><td><strong>السعال المؤقت</strong></td><td>قد يزيد لأن المجاري التنفسية تبدأ في التنظف.</td><td>ماء دافئ، ومتابعة إن استمر.</td></tr>
+    </tbody>
+  </table>
+</section>
+<section class="panel" id="panel-plan" role="tabpanel" aria-labelledby="tab-plan">
+  <div class="section-head">
+    <span class="kicker">عمل منظم</span>
+    <h2>خطة أنشطة الجماعة على مدار العام</h2>
+  </div>
+  <div class="card">
+    <p>الخطة المقترحة التالية تجعل عمل الجماعة مستمرًا لا موسميًا. وهي قابلة للتعديل بحسب تقويم المدرسة والمناسبات الرسمية، وتُنفذ بالتعاون مع الأخصائية الاجتماعية أ/ عزيزة عباس وإدارة المدرسة.</p>
+  </div>
+  <table>
+    <caption>خطة مقترحة للعام الدراسي</caption>
+    <thead><tr><th>الشهر</th><th>النشاط</th><th>المخرج المتوقع</th></tr></thead>
+    <tbody>
+      <tr><td><strong>سبتمبر</strong></td><td>تشكيل الجماعة وتوزيع الأدوار وتحديد قائد الفريق</td><td>قائمة أعضاء ومهام مكتوبة</td></tr>
+      <tr><td><strong>أكتوبر</strong></td><td>ندوة تعريفية عن مخاطر التدخين والمخدرات</td><td>حضور طلابي وتوثيق بالصور</td></tr>
+      <tr><td><strong>نوفمبر</strong></td><td>توزيع المطوية والبطاقات داخل الفصول</td><td>تغطية أكبر عدد من الفصول</td></tr>
+      <tr><td><strong>ديسمبر</strong></td><td>مسابقة رسم أو تصميم توعوي بين الفصول</td><td>أعمال طلابية تُعرض في المدرسة</td></tr>
+      <tr><td><strong>يناير</strong></td><td>ندوة لأولياء الأمور عن الحوار مع الأبناء</td><td>مشاركة أسرية وتوصيات</td></tr>
+      <tr><td><strong>فبراير</strong></td><td>ورشة مهارات الرفض وإدارة الضغط</td><td>تدريب عملي لمجموعات صغيرة</td></tr>
+      <tr><td><strong>مارس</strong></td><td>حملة «اعرف رقمك» لتعريف الطلاب بأرقام المساعدة</td><td>ملصقات وأرقام على لوحات الفصول</td></tr>
+      <tr><td><strong>أبريل</strong></td><td>ندوة مع مختص من جهة رسمية</td><td>محتوى موثق وأسئلة وأجوبة</td></tr>
+      <tr><td><strong>مايو</strong></td><td>معرض صغير لمخرجات الجماعة</td><td>ملف إنجاز متكامل</td></tr>
+      <tr><td><strong>يونيو</strong></td><td>تقييم الأنشطة وخطة العام القادم</td><td>تقرير ختامي وتوصيات</td></tr>
+    </tbody>
+  </table>
+  <div class="grid two">
+    <div class="card soft">
+      <h3>كيف نقيس نجاح النشاط؟</h3>
+      <ul>
+        <li>عدد الطلاب الذين حضروا، ونسبة الفصول التي وصلتها المطويات.</li>
+        <li>عدد الأسئلة التي طرحها الطلاب في الندوة، فهي مؤشر اهتمام حقيقي.</li>
+        <li>عدد الطلاب الذين انضموا إلى الجماعة بعد النشاط.</li>
+        <li>عدد الحالات التي وصلت للأخصائي الاجتماعي بعد حملة التوعية، وهو مؤشر ثقة.</li>
+        <li>مدى معرفة الطلاب بأرقام المساعدة قبل الحملة وبعدها.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>قواعد تنظيم أي نشاط</h3>
+      <ul>
+        <li>موافقة إدارة المدرسة قبل التنفيذ، وتحديد موعد لا يتعارض مع الدراسة.</li>
+        <li>لغة محترمة في كل المواد، بلا سخرية من أحد ولا اتهام لأحد.</li>
+        <li>عدم عرض صور أو مواد قد تُفهم كدعوة للتجربة.</li>
+        <li>توثيق النشاط بالصور والتاريخ والأسماء، مع احترام الخصوصية.</li>
+        <li>تسليم مخرجات النشاط للأخصائي الاجتماعي لإضافتها لملف الإنجاز.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-project" role="tabpanel" aria-labelledby="tab-project">
+  <div class="section-head">
+    <span class="kicker">توثيق</span>
+    <h2>مسار إعداد المشروع</h2>
+  </div>
+  <ol class="timeline">
+    <li><strong>قراءة ورقة المسابقة:</strong> تحديد شروط المسابقة وموضوعاتها والفئة المستهدفة ومواعيد التقييم، قبل أي خطوة تنفيذية.</li>
+    <li><strong>تحديد الفكرة:</strong> مشروع واحد متميز يوضح إنجازات الجماعة داخل المدرسة وخارجها، بمواد متعددة تخدم التوعية.</li>
+    <li><strong>جمع المادة العلمية:</strong> الرجوع إلى مصادر رسمية: منظمة الصحة العالمية، وصندوق مكافحة وعلاج الإدمان، ووزارة الداخلية للأرقام الرسمية.</li>
+    <li><strong>كتابة البحث:</strong> بحث منظم بمقدمة وأقسام وخاتمة، بلغة فصحى مباشرة، مع مراعاة ألا يحتوي على أسئلة أو تدريبات.</li>
+    <li><strong>تصميم المطوية والملصق:</strong> مواد مطبوعة على A4، بالألوان، تغطي الوجه والظهر، وتخلو من أي فراغ يُملأ أو ملاحظة داخلية.</li>
+    <li><strong>إعداد العرض التقديمي:</strong> عرض يشرح الفكرة والأنشطة والأثر، مع مراعاة اللغة الرسمية والأرقام الموحدة.</li>
+    <li><strong>بناء الموقع الإلكتروني:</strong> هذه الصفحة، لتكون مرجعًا دائمًا للطلاب وأولياء الأمور.</li>
+    <li><strong>المراجعة النهائية:</strong> مراجعة الأرقام والأسماء والصفوف واسم المدرسة والإشراف قبل التسليم.</li>
+    <li><strong>التسليم:</strong> تسليم الملفات للجنة في الموعد المحدد، مع نسخة إلكترونية من كل ملف.</li>
+  </ol>
+  <div class="card note">
+    <h3>مبدأ ثابت في المشروع</h3>
+    <p>كل ما في هذا المشروع مبني على قاعدة واحدة: معلومات صحيحة بمصادرها، ولغة تحترم عقل الطالب، وخطوة عملية يستطيع أن يفعلها اليوم. لا مبالغة ولا تهويل ولا أرقام بلا مصدر.</p>
+  </div>
+</section>
+<section class="panel" id="panel-student" role="tabpanel" aria-labelledby="tab-student">
+  <div class="section-head">
+    <span class="kicker">لك أنت</span>
+    <h2>دليل الطالب: عشر دقائق تحمي قرارك</h2>
+  </div>
+  <div class="card">
+    <p>هذا القسم مكتوب لك وحدك، بلا وعظ. اقرأه مرة واحدة بتركيز، ثم احتفظ بالخطوات الثلاث الأخيرة في ذاكرتك: تعرف، ارفض، اطلب مساعدة.</p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>اعرف ما تواجهه</h3>
+      <p>النيكوتين مادة شديدة الإدمان، وليس «عادة» يمكن تركها بلا ثمن. من يعرف هذه الحقيقة مسبقًا يكون أقل عرضة للتجربة من الذي يظن أن الأمر بسيط.</p>
+    </div>
+    <div class="card">
+      <h3>لا تجرّب للتأكد</h3>
+      <p>لا تحتاج أن تجرب شيئًا لتتأكد أنه ضار، كما لا تحتاج أن تلمس نارًا لتتأكد أنها تحرق. هذا ليس خوفًا، بل عقل.</p>
+    </div>
+    <div class="card">
+      <h3>حدد جملة رفضك</h3>
+      <p>اختر جملة قصيرة تحفظها: «لا شكرًا»، «مش بحب»، «عندي التزام». الجملة الجاهزة تنقذك في لحظة لا تجد فيها كلامًا.</p>
+    </div>
+    <div class="card">
+      <h3>اتفق مع صديق</h3>
+      <p>الاتفاق مع صديق على الرفض المشترك يضاعف قوتك، ويجعل قرارك أسهل أمام المجموعة.</p>
+    </div>
+    <div class="card">
+      <h3>اعرف بدائلك</h3>
+      <p>اكتب ثلاث بدائل تلجأ إليها عند التوتر: مشي قصير، تمرين تنفس، مكالمة مع شخص تثق به. البديل الجاهز يمنع الفراغ الذي تملؤه العادة.</p>
+    </div>
+    <div class="card">
+      <h3>احمِ نومك</h3>
+      <p>قلة النوم تضعف التركيز وتزيد التوتر وتقلل قدرتك على مقاومة الضغط. النوم المنتظم جزء من الوقاية لا رفاهية.</p>
+    </div>
+    <div class="card">
+      <h3>راقب مصروفك</h3>
+      <p>إذا وجدت أن مصروفك يضيع في أشياء لا تفيدك، فهذه إشارة تستحق التفكير. المال الذي توفره اليوم هو فرص tomorrow.</p>
+    </div>
+    <div class="card">
+      <h3>لا تخفِ عن نفسك</h3>
+      <p>إذا اكتشفت أنك بدأت تكذب على نفسك لتبرير سلوك، فهذه أول علامة تحتاج توقفًا صادقًا. الصدق مع النفس أول خطوة.</p>
+    </div>
+    <div class="card">
+      <h3>اطلب مساعدة مبكرًا</h3>
+      <p>لا تنتظر أن تصل إلى مرحلة لا تستطيع الخروج منها. طلب المساعدة في البداية أسهل ألف مرة من طلبها في النهاية.</p>
+    </div>
+    <div class="card">
+      <h3>كن أنت المساند</h3>
+      <p>إذا رأيت صديقًا في خطر، لا تكن متفرجًا. كلمة هادئة ومكالمة واحدة قد تغيّر مسار شخص بالكامل.</p>
+    </div>
+  </div>
+  <div class="card soft">
+    <h3>ثلاث جمل تقولها في ثلاث مواقف</h3>
+    <ul>
+      <li><strong>عند العرض:</strong> «لا شكرًا، أنا مش بعمل كده» — بلا تفسير طويل.</li>
+      <li><strong>عند السخرية:</strong> «خلاص، كل واحد حر في نفسه» ثم تغيير الموضوع أو الخروج.</li>
+      <li><strong>عند القلق على صديق:</strong> «أنا لاحظت إنك متغير، وأنا معاك لو عايز نتكلم أو نروح لحد يسمعنا».</li>
+    </ul>
+  </div>
+</section>
+<section class="panel" id="panel-messages" role="tabpanel" aria-labelledby="tab-messages">
+  <div class="section-head">
+    <span class="kicker">مواد جاهزة</span>
+    <h2>رسائل توعوية قصيرة جاهزة للاستخدام</h2>
+  </div>
+  <div class="card note">
+    <p>هذه رسائل قصيرة يمكن استخدامها في الإذاعة المدرسية، أو على لوحة الإعلانات، أو في مجموعات الفصول، أو في المطوية. كل رسالة مستقلة، ويمكن اختيار ما يناسب المناسبة.</p>
+  </div>
+  <div class="grid two">
+    <div class="card soft">
+      <p style="margin:0"><strong>«قرارك اليوم يرسم صحتك بعد عشرين سنة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«لا يوجد مستوى آمن من دخان التبغ — هذا ما تقوله منظمة الصحة العالمية.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«السيجارة الإلكترونية ليست بديلًا آمنًا، فيها نيكوتين وفيها مواد أخرى.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الماء في الشيشة لا يرشّح الدخان، ولا يحمي رئتك.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«من يجلس معك في غرفة فيها دخان يستنشق ضررك معك.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الدخان غير المباشر يمرض غير المدخنين، وليس مجرد رائحة عابرة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«النيكوتين يعطيك هدوءًا لدقائق، ويأخذ منك توازنك لساعات.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الإقلاع في أي عمر ينفع، والبداية الأفضل اليوم.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«طلب المساعدة ليس ضعفًا، بل قرار شخص يعرف قيمة نفسه.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«خط المساعدة 16023 يعمل في سرية تامة ومجانًا.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الإبلاغ عن ترويج المواد يحمي زميلًا قد لا يعرف كيف يحمي نفسه.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«مهارة قول «لا» تُتعلَّم بالتدريب، لا بالصدفة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الصحبة التي تحترم قرارك هي الصحبة التي تستحق وقتك.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«لا تُقاس الرجولة بعدد السجائر، بل بقدرتك على حماية نفسك ومن حولك.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«النوم الكافي أفضل منبه للمذاكرة من أي مشروب طاقة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الإدمان حالة صحية قابلة للعلاج، والوصمة هي التي تؤخر العلاج.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«من يعرف رقم المساعدة يملك خيارًا إضافيًا في لحظة الخطر.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«المطوية في يدك قد تنقذ شخصًا لا تجرؤ على سؤاله.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«لا تنتظر أن تصل إلى القاع لتبدأ، ابدأ من أول درجة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«البيت الخالي من الدخان هدية لأطفالك قبل أن يولدوا.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«المعلم الذي يلاحظ التغيير المبكر يمنع مشكلة كبيرة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الأسرة التي تسمع بلا حكم تصبح أول من يلجأ إليه الابن.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«لا يوجد «مرة واحدة مضمونة»، والخطر يبدأ من أول استخدام.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الرياضة تبني جسمًا، والوعي يبني قرارًا، والاثنان معًا يبنيان حياة.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الوقاية ليست خوفًا، الوقاية معرفة واختيار.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«من يحترم جسده لا يضع فيه ما يضره.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«التوعية المستمرة أنفع من حملة موسمية.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«الطالب الشاطر هو من يفكر قبل أن يقلّد.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«كل يوم بلا تدخين هو استثمار في صحتك ومستقبلك.»</strong></p>
+    </div>
+    <div class="card soft">
+      <p style="margin:0"><strong>«ابدأ بسؤال واحد: ماذا أريد من حياتي؟ ثم قرر.»</strong></p>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-emergency" role="tabpanel" aria-labelledby="tab-emergency">
+  <div class="section-head">
+    <span class="kicker">حالة طارئة</span>
+    <h2>ماذا تفعل في الدقائق الأولى؟</h2>
+  </div>
+  <div class="card warn">
+    <p>هذه التعليمات للتوعية العامة فقط، ولا تُغني عن توجيهات المسعف. القاعدة الأولى: حياة الإنسان قبل أي اعتبار آخر، ولا تُؤخّر الاتصال خوفًا من عقاب.</p>
+  </div>
+  <ol class="timeline">
+    <li><strong>اتصل بالإسعاف 123 فورًا:</strong> اشرح الموقف باختصار: نوع المادة إن عُرف، والكمية، وحالة الشخص الآن، والعنوان بدقة.</li>
+    <li><strong>لا تترك الشخص وحده:</strong> ابقَ معه وتحدث معه بصوت هادئ، وابقَ على اتصال بالمسعف إن أمكن.</li>
+    <li><strong>لا تُجبره على التقيؤ:</strong> التقيؤ غير المنظم قد يسبب اختناقًا، واتبع تعليمات المسعف فقط.</li>
+    <li><strong>ضع الشخص في وضعية آمنة:</strong> إذا كان يتنفس لكنه غير واعٍ، ضعه على جنبه حتى لا يختنق، وراقب التنفس.</li>
+    <li><strong>ابعد الحاضرين:</strong> قلّل الزحام والضوضاء، ولا تصور الحالة، فهذا يحمي كرامة الشخص ولا يعيق الإسعاف.</li>
+    <li><strong>أبلغ شخصًا كبيرًا موثوقًا:</strong> المعلم أو الأخصائي الاجتماعي أو أحد الوالدين، فالتصرف الفردي لا يكفي في هذه الحالات.</li>
+    <li><strong>احفظ المعلومات:</strong> اسم المادة إن عُرفت، والوقت، وما تم فعله، فهذه المعلومات تساعد الطبيب.</li>
+  </ol>
+  <div class="card">
+    <h3>أرقام تُحفظ عن ظهر قلب</h3>
+    <div class="grid three">
+      <div class="hotline">
+        <div class="digits">123</div>
+        <div><strong>الإسعاف</strong></div>
+      </div>
+      <div class="hotline">
+        <div class="digits">122</div>
+        <div><strong>النجدة</strong></div>
+      </div>
+      <div class="hotline">
+        <div class="digits">16023</div>
+        <div><strong>خط علاج الإدمان</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-jury" role="tabpanel" aria-labelledby="tab-jury">
+  <div class="section-head">
+    <span class="kicker">تحضير العرض</span>
+    <h2>أسئلة متوقعة من لجنة التحكيم وإجاباتها</h2>
+  </div>
+  <div class="card note">
+    <p>الهدف من هذا القسم أن يكون الفريق مستعدًا لشرح مشروعه بثقة. الإجابات قصيرة ومباشرة، ويمكن لكل عضو أن يتدرب عليها بصوته.</p>
+  </div>
+  <div class="accordion" id="jury-accordion">
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-0" id="jury-btn-0">
+        <span>ما فكرة المشروع في سطر واحد؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-0" role="region" aria-labelledby="jury-btn-0">
+        <p>مشروع توعوي متكامل يهدف إلى تعريف طلاب المرحلة الثانوية بمخاطر التدخين والمخدرات وطرق الوقاية منها، وتمكينهم من مهارة الرفض، وتعريفهم بطرق المساعدة الرسمية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-1" id="jury-btn-1">
+        <span>لماذا اخترتم موضوع التدخين والمخدرات؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-1" role="region" aria-labelledby="jury-btn-1">
+        <p>لأنه الموضوع المطروح في المسابقة، ولأنه يمس طلاب المرحلة الثانوية مباشرة، ويؤثر على الصحة والدراسة والأسرة والمستقبل، والوقاية فيه ممكنة ومؤثرة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-2" id="jury-btn-2">
+        <span>ما الجديد في مشروعكم؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-2" role="region" aria-labelledby="jury-btn-2">
+        <p>الجمع بين خمس مواد متكاملة: بحث مكتوب، ومطوية، وملصق وبطاقات، وعرض تقديمي، وموقع إلكتروني يبقى مرجعًا متاحًا في أي وقت، مع التزام صارم بالمصادر الرسمية وعدم ذكر أي رقم دون مصدره.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-3" id="jury-btn-3">
+        <span>من الفئة المستهدفة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-3" role="region" aria-labelledby="jury-btn-3">
+        <p>طلاب المرحلة الثانوية بشكل أساسي، والمعلمون وأولياء الأمور بشكل مساند، لأن التوعية تعمل أفضل عندما تشمل من يؤثر في الطالب يوميًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-4" id="jury-btn-4">
+        <span>كيف نفذتم التوعية فعليًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-4" role="region" aria-labelledby="jury-btn-4">
+        <p>من خلال ندوات توعوية داخل المدرسة، إحداها ألقاها الدكتور أحمد شوري، بإشراف الأخصائية الاجتماعية أ/ عزيزة عباس، ثم مواد مطبوعة وزعت داخل الفصول.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-5" id="jury-btn-5">
+        <span>كيف تضمنون دقة المعلومات؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-5" role="region" aria-labelledby="jury-btn-5">
+        <p>كل معلومة في المواد ترجع إلى مصدر رسمي مذكور، وأغلب الأرقام من منظمة الصحة العالمية بتحديث ٢٠٢٦، وأرقام المساعدة من مواقع الجهات الرسمية المصرية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-6" id="jury-btn-6">
+        <span>لماذا لم تضعوا أسئلة أو تدريبات في المواد؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-6" role="region" aria-labelledby="jury-btn-6">
+        <p>لأن المطلوب في المسابقة مواد توعوية وشرح، وقد التزمنا بأن تكون المواد خالية من الأسئلة والتدريبات ومن أي فراغ يُملأ أو ملاحظات داخلية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-7" id="jury-btn-7">
+        <span>كيف تختلف موادكم عن مطويات جاهزة من الإنترنت؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-7" role="region" aria-labelledby="jury-btn-7">
+        <p>المواد مكتوبة خصيصًا لمدرستنا ولطلابنا، وتحمل اسم المدرسة والفريق والإشراف، وتخاطب طالب الثانوية بلغة مباشرة، ومبنية على مصادر موثقة ومحدثة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-8" id="jury-btn-8">
+        <span>ما مؤشر نجاح المشروع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-8" role="region" aria-labelledby="jury-btn-8">
+        <p>معرفة الطلاب بأرقام المساعدة قبل الحملة وبعدها، وعدد الطلاب الذين حضروا الندوات وطرحوا أسئلة، وعدد من انضم إلى الجماعة، وعدد الحالات التي وصلت للأخصائي الاجتماعي.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-9" id="jury-btn-9">
+        <span>كيف استفدتم من الموقع الإلكتروني؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-9" role="region" aria-labelledby="jury-btn-9">
+        <p>الموقع يبقي المعلومة متاحة بعد انتهاء الندوة، ويمكن لأي طالب أو ولي أمر فتحه في أي وقت، ويعمل كمرجع للمعلمين أيضًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-10" id="jury-btn-10">
+        <span>ما دور كل عضو في الفريق؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-10" role="region" aria-labelledby="jury-btn-10">
+        <p>توزيع واضح: إعداد المادة العلمية، والتصميم والطباعة، والعرض والتقديم، والتوثيق وملف الإنجاز، مع مراجعة جماعية لكل مخرج قبل التسليم.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-11" id="jury-btn-11">
+        <span>كيف تعاملتم مع حساسية الموضوع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-11" role="region" aria-labelledby="jury-btn-11">
+        <p>بلغتنا محترمة بلا سخرية ولا اتهام، ولا نذكر أسماء تجارية ولا طرق تعاطٍ، ونركز على المعلومة والبديل وطريق المساعدة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-12" id="jury-btn-12">
+        <span>هل راعيتم الجانب النفسي للطلاب؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-12" role="region" aria-labelledby="jury-btn-12">
+        <p>نعم، خصصنا أقسامًا عن الضغط النفسي وكيفية إدارته، وعن الوصمة التي تمنع طلب المساعدة، وعن مهارات الرفض والحوار الأسري.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-13" id="jury-btn-13">
+        <span>كيف ستستمرون بعد المسابقة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-13" role="region" aria-labelledby="jury-btn-13">
+        <p>لدينا خطة أنشطة شهرية تشمل ندوات وورش مهارات وحملات توعية ومعرضًا سنويًا، مع تحديث الموقع وإضافة مواد جديدة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-14" id="jury-btn-14">
+        <span>ما أصعب تحدٍ واجهكم؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-14" role="region" aria-labelledby="jury-btn-14">
+        <p>الوصول إلى معلومة موثقة بدل الأرقام المتداولة بلا مصدر، وقد حللنا ذلك بالرجوع إلى المواقع الرسمية وعدم ذكر أي رقم لا نستطيع نسبته.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-15" id="jury-btn-15">
+        <span>كيف تقيسون أثر المطوية تحديدًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-15" role="region" aria-labelledby="jury-btn-15">
+        <p>من خلال توزيعها على الفصول، وملاحظة الأسئلة التي يطرحها الطلاب بعد قراءتها، ومن خلال تخصيص فقرة في الإذاعة المدرسية لشرح محتواها.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-16" id="jury-btn-16">
+        <span>ماذا تعلمتم من المشروع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-16" role="region" aria-labelledby="jury-btn-16">
+        <p>أن التوعية ليست محاضرة تُلقى، بل معلومة تُفهم ومهارة تُتدرب وطريق مساعدة يُعرف، وأن الدقة في المعلومة هي أساس المصداقية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-17" id="jury-btn-17">
+        <span>هل هناك جهات تعاونتم معها؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-17" role="region" aria-labelledby="jury-btn-17">
+        <p>التعاون الأساسي داخل المدرسة مع إدارة المدرسة والأخصائية الاجتماعية أ/ عزيزة عباس، والاستناد إلى مصادر رسمية في المادة العلمية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-18" id="jury-btn-18">
+        <span>ما الرسالة التي تريدون أن تصل؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-18" role="region" aria-labelledby="jury-btn-18">
+        <p>أن الوقاية تبدأ بمعلومة صحيحة وقرار شخصي، وأن من يحتاج مساعدة يجدها بلا خوف ولا وصمة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="jury-panel-19" id="jury-btn-19">
+        <span>لو عدتم للبداية، ماذا ستفعلون بشكل مختلف؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="jury-panel-19" role="region" aria-labelledby="jury-btn-19">
+        <p>سنبدأ بجمع المصادر الرسمية قبل كتابة أي سطر، ونحدد صيغة موحدة للأرقام والأسماء من اليوم الأول، لتقليل المراجعات في النهاية.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-encyclopedia" role="tabpanel" aria-labelledby="tab-encyclopedia">
+  <div class="section-head">
+    <span class="kicker">مرجع موسع</span>
+    <h2>موسوعة الأسئلة التوعوية</h2>
+  </div>
+  <div class="card">
+    <p>أسئلة متعددة تدور حول الموضوع نفسه من زوايا مختلفة: صحية، ونفسية، واجتماعية، ودراسية، وأسرية. صيغت لتكون قصيرة ومباشرة، ويمكن للمعلم أو عضو الجماعة استخدامها كما هي في الحوار الصفي.</p>
+  </div>
+  <div class="accordion" id="enc-accordion">
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-0" id="enc-btn-0">
+        <span>ما الفرق بين التدخين والتعاطي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-0" role="region" aria-labelledby="enc-btn-0">
+        <p>التدخين شكل من استخدام التبغ، وهو مادة تحتوي على النيكوتين المسبب للإدمان. والتعاطي مصطلح أوسع يشمل استخدام مواد مؤثرة على العقل. والاثنان يشتركان في أن الخطر يبدأ من أول استخدام.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-1" id="enc-btn-1">
+        <span>هل النيكوتين مخدر؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-1" role="region" aria-labelledby="enc-btn-1">
+        <p>النيكوتين مادة مسببة للإدمان بشدة، ويصنف ضمن مواد التبغ. والأهم للطالب ليس التصنيف القانوني، بل أن الاعتماد عليه يحدث بسرعة وأن الإقلاع يحتاج دعمًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-2" id="enc-btn-2">
+        <span>ما معنى «إدمان سلوكي»؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-2" role="region" aria-labelledby="enc-btn-2">
+        <p>هو اعتماد على سلوك معين (مثل المقامرة أو الاستخدام المفرط للشاشات) بشكل يشبه في آثاره الاعتماد على المواد. وليس كل استخدام مفرط إدمانًا، لكن الاستمرار رغم الضرر علامة تستحق الانتباه.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-3" id="enc-btn-3">
+        <span>هل هناك أشخاص أكثر عرضة للإدمان؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-3" role="region" aria-labelledby="enc-btn-3">
+        <p>نعم، توجد عوامل وراثية ونفسية واجتماعية تزيد الاحتمال، لكن وجود العوامل لا يعني حتمية الإدمان، وغيابها لا يعني الأمان. الوقاية تنفع للجميع.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-4" id="enc-btn-4">
+        <span>كم يستغرق ظهور الاعتماد على النيكوتين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-4" role="region" aria-labelledby="enc-btn-4">
+        <p>يختلف من شخص لآخر، ولا يمكن الجزم برقم. المهم أن البداية قد تكون سريعة عند بعض المراهقين، ولهذا لا يُنصح بالتجربة أصلًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-5" id="enc-btn-5">
+        <span>هل الإقلاع المفاجئ أفضل من التدريجي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-5" role="region" aria-labelledby="enc-btn-5">
+        <p>لكل مسار حالاته. الإقلاع المفاجئ يناسب بعض الناس، والتدريجي يناسب آخرين، والمهم أن يكون هناك خطة ودعم ومتابعة. وفي حالات الاعتماد الشديد يُستحسن استشارة مختص.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-6" id="enc-btn-6">
+        <span>هل الأعشاب والبدائل الطبيعية آمنة للإقلاع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-6" role="region" aria-labelledby="enc-btn-6">
+        <p>ليست كلها مدروسة، وبعضها قد يتفاعل مع أدوية. لا تعتمد على منتج بلا مشورة، والأفضل طلب مساعدة مختص لاختيار الطريقة المناسبة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-7" id="enc-btn-7">
+        <span>ما أثر التدخين على الرياضيين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-7" role="region" aria-labelledby="enc-btn-7">
+        <p>يقلل كفاءة الرئة والتحمل، ويؤثر على الدورة الدموية والتعافي بعد المجهود، ويضعف الأداء مع الوقت. الرياضي أول من يلاحظ الفرق.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-8" id="enc-btn-8">
+        <span>هل التدخين يؤثر على الطول والنمو؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-8" role="region" aria-labelledby="enc-btn-8">
+        <p>التبغ يضر الصحة العامة للنمو، ويؤثر على أجهزة الجسم المتعددة. والأفضل عدم التعرض له في سن النمو.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-9" id="enc-btn-9">
+        <span>هل التدخين يؤثر على الصوت؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-9" role="region" aria-labelledby="enc-btn-9">
+        <p>نعم، يسبب تهيج الحلق والحنجرة وبحة متكررة، وهذا مهم لمن يستخدم صوته في القراءة أو الإنشاد أو التمثيل.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-10" id="enc-btn-10">
+        <span>هل هناك علاقة بين التدخين والأسنان؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-10" role="region" aria-labelledby="enc-btn-10">
+        <p>نعم، تصبغ الأسنان، والتهاب اللثة، ورائحة النفس، وزيادة خطر مشاكل الفم. وهي من أوضح الآثار التي يلاحظها الطالب بنفسه.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-11" id="enc-btn-11">
+        <span>كيف يؤثر التدخين على حاسة الشم والتذوق؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-11" role="region" aria-labelledby="enc-btn-11">
+        <p>يضعف الحاستين تدريجيًا، وهذا يؤثر على استمتاع الشخص بالطعام ويقلل قدرته على تمييز الروائح، ومنها رائحة الدخان نفسه.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-12" id="enc-btn-12">
+        <span>هل التدخين يزيد القلق فعلًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-12" role="region" aria-labelledby="enc-btn-12">
+        <p>يخفف الشعور بالتوتر لحظات بسبب إزالة أعراض نقص النيكوتين، لكنه يزيد القلق العام على المدى الطويل، ويؤدي إلى حلقة اعتماد متكررة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-13" id="enc-btn-13">
+        <span>هل هناك علاقة بين النوم والتدخين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-13" role="region" aria-labelledby="enc-btn-13">
+        <p>النيكوتين منبه، ويؤثر على جودة النوم، وقد يسبب استيقاظًا مبكرًا وأرقًا. وقلة النوم تؤثر بدورها على المزاج والتركيز.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-14" id="enc-btn-14">
+        <span>كيف يؤثر التدخين على التحصيل الدراسي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-14" role="region" aria-labelledby="enc-btn-14">
+        <p>من خلال تأثيره على النوم والتركيز والغياب المتكرر والصحة العامة. الطالب الذي يدخن قد يبذل مجهودًا أكبر ليصل إلى نتيجة أقل.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-15" id="enc-btn-15">
+        <span>هل التدخين يؤثر على العلاقات الاجتماعية؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-15" role="region" aria-labelledby="enc-btn-15">
+        <p>قد يقيّد العلاقات في دائرة ضيقة، ويسبب نفور بعض الناس من الرائحة، ويخلق صراعات أسرية متكررة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-16" id="enc-btn-16">
+        <span>ما أثر التدخين على غير المدخنين في البيت؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-16" role="region" aria-labelledby="enc-btn-16">
+        <p>الدخان غير المباشر يضر الأطفال والكبار، ويزيد نوبات الربو والالتهابات التنفسية عند الأطفال. البيت الخالي من الدخان حماية حقيقية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-17" id="enc-btn-17">
+        <span>هل يمكن أن يدخن الشخص ويظل بصحة جيدة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-17" role="region" aria-labelledby="enc-btn-17">
+        <p>قد لا تظهر الأعراض فورًا، لكن الأثر يتراكم على المدى الطويل. غياب الأعراض اليوم ليس دليلًا على غياب الضرر.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-18" id="enc-btn-18">
+        <span>ما معنى «الجرعة الزائدة» في التبغ؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-18" role="region" aria-labelledby="enc-btn-18">
+        <p>المصطلح يُستخدم أساسًا مع المواد الأخرى، لكن النيكوتين بجرعات عالية سام أيضًا، وخاصة عند الأطفال، ويستوجب حالة الطوارئ عند ظهور أعراض حادة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-19" id="enc-btn-19">
+        <span>هل السيجارة الإلكترونية تسبب إدمانًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-19" role="region" aria-labelledby="enc-btn-19">
+        <p>نعم إذا احتوت على النيكوتين، وهو الغالب في كثير من المنتجات. وقد يبدأ الاعتماد بسرعة عند المراهقين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-20" id="enc-btn-20">
+        <span>ما خطر مشاركة السيجارة الإلكترونية مع الآخرين؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-20" role="region" aria-labelledby="enc-btn-20">
+        <p>خطر انتقال العدوى التنفسية، وخطر انتقال الاعتماد على النيكوتين، وخطر الجهل بمحتوى السائل المستخدم.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-21" id="enc-btn-21">
+        <span>هل التبغ المسخّن ينتج دخانًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-21" role="region" aria-labelledby="enc-btn-21">
+        <p>ينتج أبخرة تحتوي على مواد ضارة، ويظل تبغًا بنيكوتين، ولا يُعد بديلًا آمنًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-22" id="enc-btn-22">
+        <span>ما الذي يجعل الإقلاع صعبًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-22" role="region" aria-labelledby="enc-btn-22">
+        <p>الاعتماد على النيكوتين، والعوامل النفسية المرتبطة بالعادة (الوقت، المكان، الصحبة)، وأعراض الانسحاب. ولهذا يحتاج الإقلاع إلى خطة تشمل الجانبين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-23" id="enc-btn-23">
+        <span>ما أول خطوة عملية للإقلاع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-23" role="region" aria-labelledby="enc-btn-23">
+        <p>تحديد يوم للبدء، وإخبار شخص يدعمك، وإزالة أدوات التدخين من محيطك، وتحديد بدائل لللحظات التي تشتهي فيها السيجارة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-24" id="enc-btn-24">
+        <span>كيف أتعامل مع الرغبة الملحّة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-24" role="region" aria-labelledby="enc-btn-24">
+        <p>الرغبة تأتي في موجات قصيرة، وتأجيلها خمس دقائق مع تغيير المكان وشرب ماء يقلل شدتها. وتكرار ذلك يضعفها تدريجيًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-25" id="enc-btn-25">
+        <span>هل الرياضة تساعد في الإقلاع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-25" role="region" aria-labelledby="enc-btn-25">
+        <p>نعم، تحسن المزاج والنوم وتقلل التوتر، وتمنح بديلًا صحيًا للوقت الذي كان يُستهلك في التدخين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-26" id="enc-btn-26">
+        <span>هل يجب إخبار الأسرة بقرار الإقلاع؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-26" role="region" aria-labelledby="enc-btn-26">
+        <p>مفيد في الغالب، فالدعم الأسري يرفع فرص النجاح. وإن كان الإعلان سيسبب ضغطًا، فيمكن البدء بدعم شخص واحد موثوق.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-27" id="enc-btn-27">
+        <span>ماذا لو انتكست بعد فترة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-27" role="region" aria-labelledby="enc-btn-27">
+        <p>الانتكاس لا يعني الفشل، بل يعني أن الخطة تحتاج تعديلًا. العودة السريعة للخطة أهم من جلد الذات، وطلب الدعم في هذه اللحظة هو التصرف الصحيح.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-28" id="enc-btn-28">
+        <span>كيف أساعد صديقًا لا يريد المساعدة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-28" role="region" aria-labelledby="enc-btn-28">
+        <p>لا تُجبره ولا تقاطعه، وابقَ حاضرًا، وأعطه معلومة واحدة موثقة، واعرض المساندة عند أول استعداد. وأخبر شخصًا كبيرًا موثوقًا إذا كان الخطر على حياته.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-29" id="enc-btn-29">
+        <span>هل يجوز إبلاغ المدرسة عن طالب يتعاطى؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-29" role="region" aria-labelledby="enc-btn-29">
+        <p>الهدف هو حماية الطالب، والإبلاغ للأخصائي الاجتماعي هو المسار الصحيح، لأنه يتعامل مع الحالة بسرية ويساعد على العلاج بدل العقاب.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-30" id="enc-btn-30">
+        <span>ما دور الأخصائي الاجتماعي بالضبط؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-30" role="region" aria-labelledby="enc-btn-30">
+        <p>استقبال الحالة، وتقييمها، ودعم الطالب وأسرته، والتحويل للجهات المختصة عند الحاجة، والمتابعة داخل المدرسة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-31" id="enc-btn-31">
+        <span>ما الفرق بين العقاب والدعم؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-31" role="region" aria-labelledby="enc-btn-31">
+        <p>العقاب يهدف إلى الردع، والدعم يهدف إلى التغيير. وفي موضوع صحي كالإدمان، الدعم هو ما ينتج تغييرًا مستقرًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-32" id="enc-btn-32">
+        <span>هل يمكن أن يحدث الإدمان من الأدوية الموصوفة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-32" role="region" aria-labelledby="enc-btn-32">
+        <p>نعم عند إساءة الاستخدام أو الاستخدام بلا إشراف، وخاصة المسكنات الأفيونية والمهدئات. الالتزام بوصفة الطبيب أمر جوهري.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-33" id="enc-btn-33">
+        <span>ما خطر استخدام أدوية شخص آخر؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-33" role="region" aria-labelledby="enc-btn-33">
+        <p>خطر كبير، لأن الجرعة والحالة الصحية تختلف، وقد يحدث تفاعل دوائي أو تسمم. الدواء الموصوف لشخص ليس دواءً للآخر.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-34" id="enc-btn-34">
+        <span>كيف أتأكد من معلومة صحية؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-34" role="region" aria-labelledby="enc-btn-34">
+        <p>ارجع إلى جهة رسمية: وزارة الصحة، منظمة الصحة العالمية، أو جهة متخصصة معروفة، وتأكد من تاريخ نشر المعلومة، ولا تعتمد على منشور مجهول المصدر.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-35" id="enc-btn-35">
+        <span>لماذا نرى أرقامًا مختلفة للمشكلة نفسها؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-35" role="region" aria-labelledby="enc-btn-35">
+        <p>لأن الأرقام تُقاس في سنوات ومجتمعات وطرق إحصاء مختلفة. ولهذا نذكر في هذا الموقع المصدر والسنة بجانب الرقم، ولا نخلط بين إحصاءين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-36" id="enc-btn-36">
+        <span>هل التوعية في المدارس كافية وحدها؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-36" role="region" aria-labelledby="enc-btn-36">
+        <p>لا، لكنها جزء مهم. الوقاية تحتاج أسرة واعية، وبيئة مدرسية داعمة، وتنفيذًا للقوانين، وخدمات علاج متاحة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-37" id="enc-btn-37">
+        <span>كيف تكون الحملة التوعوية ناجحة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-37" role="region" aria-labelledby="enc-btn-37">
+        <p>برسالة واحدة واضحة، وتكرار منظم، ومادة مناسبة للجمهور، وخطوة عملية محددة، وتوثيق للنتائج.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-38" id="enc-btn-38">
+        <span>ما أفضل توقيت لنشاط توعوي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-38" role="region" aria-labelledby="enc-btn-38">
+        <p>التوقيت المنتظم أفضل من الموسمي، ويُفضّل ربط النشاط بمناسبة أو ببداية فصل دراسي، مع تكراره على مدار العام.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-39" id="enc-btn-39">
+        <span>كيف نتعامل مع الطالب الذي يسخر من التوعية؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-39" role="region" aria-labelledby="enc-btn-39">
+        <p>بلا مواجهة. نعطيه دورًا في النشاط، فالمشاركة تحوّل السخرية إلى انتباه، وأحيانًا يكون الساخر أكثر من يحتاج المعلومة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-40" id="enc-btn-40">
+        <span>هل نستخدم صورًا للمرضى في التوعية؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-40" role="region" aria-labelledby="enc-btn-40">
+        <p>لا. الصور الصادمة قد تؤذي ولا تُعلّم، واحترام كرامة الناس أولى. نستخدم معلومات دقيقة ورسائل واضحة بدل الصور الصادمة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-41" id="enc-btn-41">
+        <span>كيف نوثق النشاط؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-41" role="region" aria-labelledby="enc-btn-41">
+        <p>بصور للمكان والجمهور بلا تصوير حالات فردية، وتقرير مكتوب بالتاريخ والحضور والمخرجات، وقائمة بالمواد الموزعة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-42" id="enc-btn-42">
+        <span>ما الذي يجعل ملف الإنجاز قويًا؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-42" role="region" aria-labelledby="enc-btn-42">
+        <p>الترتيب، والصدق في الأرقام، والصور الواضحة، والتقرير المكتوب، وإثبات الأثر بمؤشرات بسيطة مثل الحضور والأسئلة.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-43" id="enc-btn-43">
+        <span>كيف نستعد لأسئلة اللجنة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-43" role="region" aria-labelledby="enc-btn-43">
+        <p>بأن يعرف كل عضو فكرته بلا حفظ حرفي، وأن يكون قادرًا على شرح الأرقام ومصادرها، وأن يعرف ما لم يفعله المشروع بعد.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-44" id="enc-btn-44">
+        <span>ماذا نفعل إذا لم تكفِ المدة المخصصة للعرض؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-44" role="region" aria-labelledby="enc-btn-44">
+        <p>نبدأ بالفكرة، ثم الأنشطة، ثم الأثر، ونترك التفاصيل للملاحق. الأفضل أن تُفهم الفكرة كاملة في دقيقتين.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-45" id="enc-btn-45">
+        <span>كيف نتعامل مع اختلاف الآراء داخل الفريق؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-45" role="region" aria-labelledby="enc-btn-45">
+        <p>بمرجعية واضحة: المصدر الرسمي، ثم رأي المشرف، ثم تصويت الفريق. والخلاف في التفاصيل لا يفسد العمل إذا كان الاحترام موجودًا.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-46" id="enc-btn-46">
+        <span>ما أهم درس تعلمناه من العمل الجماعي؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-46" role="region" aria-labelledby="enc-btn-46">
+        <p>أن توزيع المهام بوضوح وتوثيق كل خطوة يوفر وقتًا أكبر من العمل الفردي المتوازي بلا تنسيق.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-47" id="enc-btn-47">
+        <span>كيف نضمن ألا يكون في المواد أي فراغ يُملأ؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-47" role="region" aria-labelledby="enc-btn-47">
+        <p>بمراجعة كل صفحة مطبوعة قبل التسليم، والتأكد من عدم وجود سطور توقيع أو خانات فارغة أو ملاحظات داخلية.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-48" id="enc-btn-48">
+        <span>كيف نوحد الأرقام في كل المواد؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-48" role="region" aria-labelledby="enc-btn-48">
+        <p>بقائمة واحدة معتمدة للأرقام الرسمية تُعتمد من الفريق، ثم تُراجع كل مادة عليها قبل التسليم.</p>
+      </div>
+    </div>
+    <div class="acc-item">
+      <button class="acc-btn" aria-expanded="false" aria-controls="enc-panel-49" id="enc-btn-49">
+        <span>ما القيمة الحقيقية لهذا المشروع بعد انتهاء المسابقة؟</span>
+        <span class="chev" aria-hidden="true">▾</span>
+      </button>
+      <div class="acc-panel" id="enc-panel-49" role="region" aria-labelledby="enc-btn-49">
+        <p>أن يبقى في المدرسة طلاب يعرفون الحقيقة وأرقام المساعدة ومهارة الرفض، وأن يستمر نشاط الجماعة عامًا بعد عام.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="panel" id="panel-stats" role="tabpanel" aria-labelledby="tab-stats">
+  <div class="section-head">
+    <span class="kicker">شفافية</span>
+    <h2>جدول الإحصاءات ومصادرها</h2>
+  </div>
+  <div class="card">
+    <p>هذا الجدول يجمع كل رقم إحصائي ورد في الموقع، مع مصدره وسنته. وما لم يُذكر هنا من معلومات فهو وصف عام معتمد على التعريفات المتعارف عليها في التوعية الصحية، لا إحصاء.</p>
+  </div>
+  <table>
+    <caption>الإحصاءات الواردة في الموقع ومصادرها</caption>
+    <thead><tr><th>الرقم أو المعلومة</th><th>المصدر</th><th>ملاحظة الاستخدام</th></tr></thead>
+    <tbody>
+      <tr><td>أكثر من ٧ ملايين وفاة سنويًا بسبب التبغ</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين، تحديث ٢٦ يونيو ٢٠٢٦</td><td>يُذكر معه أنه يشمل الوفيات الناتجة عن التعرض للدخان غير المباشر أيضًا.</td></tr>
+      <tr><td>أكثر من ١٫٦ مليون من غير المدخنين يموتون سنويًا بسبب الدخان غير المباشر</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>يُستخدم لإبراز أن ضرر التدخين لا يقتصر على المدخن.</td></tr>
+      <tr><td>١٫٢ مليار مستخدم للتبغ في العالم</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>رقم عالمي، لا يُنسب إلى مصر ولا إلى المدرسة.</td></tr>
+      <tr><td>نحو ٨٠٪ من مستخدمي التبغ في بلدان منخفضة ومتوسطة الدخل</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>يُستخدم في الحديث عن البعد الاقتصادي والاجتماعي.</td></tr>
+      <tr><td>أكثر من ٢٠ نوعًا من السرطان مرتبطة بالتبغ</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>يُذكر بصيغة «أكثر من» لا برقم محدد.</td></tr>
+      <tr><td>لا يوجد مستوى آمن من التعرض للتبغ</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>عبارة أساسية تُستخدم في الرد على شائعة «سيجارة واحدة لا تضر».</td></tr>
+      <tr><td>النيكوتين شديد الإدمان ويؤثر على نمو المخ في سن المراهقة</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>يُستخدم في توجيه الكلام لطلاب المرحلة الثانوية.</td></tr>
+      <tr><td>التبغ يضر تقريبًا كل عضو في الجسم</td><td>منظمة الصحة العالمية — صحيفة حقائق التبغ والنيكوتين</td><td>مقدمة مناسبة لقسم أثر التبغ على أجهزة الجسم.</td></tr>
+      <tr><td>رقم 16023 لصندوق مكافحة وعلاج الإدمان والتعاطي</td><td>الموقع الرسمي لصندوق مكافحة وعلاج الإدمان والتعاطي</td><td>رقم خدمة، وليس إحصائية.</td></tr>
+      <tr><td>رقم 115 لقطاع الأمن العام</td><td>وزارة الداخلية المصرية — صفحة أرقام الخدمات الجماهيرية</td><td>رقم خدمة، وليس إحصائية.</td></tr>
+      <tr><td>رقم 122 لشرطة النجدة</td><td>وزارة الداخلية المصرية — صفحة أرقام الخدمات الجماهيرية</td><td>رقم خدمة، وليس إحصائية.</td></tr>
+      <tr><td>رقم 123 للإسعاف</td><td>خدمات الإسعاف المصرية</td><td>رقم خدمة طارئة، وليس إحصائية.</td></tr>
+      <tr><td>رقم 15363 للإدارة العامة لمكافحة المخدرات</td><td>منشورات إخبارية مصرية متعددة عن خطوط الإبلاغ الرسمية</td><td>يُذكر كرقم إبلاغ، ويُنصح دائمًا بالتأكد من الرقم قبل استخدامه من الموقع الرسمي للوزارة.</td></tr>
+    </tbody>
+  </table>
+  <div class="card note">
+    <h3>قاعدة التعامل مع الأرقام في هذا الموقع</h3>
+    <ul>
+      <li>لا يُذكر رقم بلا مصدر وسنة.</li>
+      <li>لا تُنسب إحصائية عالمية إلى مصر أو إلى المدرسة.</li>
+      <li>عند الشك في دقة رقم، يُحذف الرقم وتُبقى الجملة الوصفية.</li>
+      <li>تُراجع الأرقام عند كل تحديث للمواد المطبوعة أو الإلكترونية.</li>
+    </ul>
+  </div>
+</section>
+<section class="panel" id="panel-team" role="tabpanel" aria-labelledby="tab-team">
+  <div class="section-head">
+    <span class="kicker">تنظيم داخلي</span>
+    <h2>دليل الفريق والتوثيق</h2>
+  </div>
+  <div class="card">
+    <p>هذا القسم موجز تنظيمي للفريق: من يفعل ماذا، وكيف تُدار الاجتماعات، وكيف يُوثّق العمل. وُضع ليكون مرجعًا داخليًا لا مادة توعوية.</p>
+  </div>
+  <div class="grid two">
+    <div class="card">
+      <h3>قائد الفريق</h3>
+      <ul>
+        <li>توزيع المهام ومتابعتها.</li>
+        <li>مراجعة كل مخرج قبل التسليم.</li>
+        <li>التواصل مع المشرف.</li>
+        <li>تمثيل الفريق في العرض أمام اللجنة.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>مسؤول المادة العلمية</h3>
+      <ul>
+        <li>جمع المصادر الرسمية والتحقق منها.</li>
+        <li>كتابة البحث ومراجعة لغته.</li>
+        <li>التأكد من نسبة كل رقم إلى مصدره.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>مسؤول التصميم والطباعة</h3>
+      <ul>
+        <li>تصميم المطوية والملصق والبطاقات.</li>
+        <li>التأكد من مقاس A4 ومن الألوان وخلو المادة من الفراغات.</li>
+        <li>طباعة نسخ تجريبية قبل الطباعة النهائية.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>مسؤول العرض التقديمي</h3>
+      <ul>
+        <li>إعداد الشرائح وتدريب الفريق على التقديم.</li>
+        <li>ضبط اللغة الرسمية والأرقام الموحدة.</li>
+        <li>التحضير لأسئلة اللجنة.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>مسؤول التوثيق</h3>
+      <ul>
+        <li>تصوير الأنشطة باحترام الخصوصية.</li>
+        <li>كتابة تقرير كل نشاط بتاريخه وحضوره.</li>
+        <li>تجميع ملف الإنجاز.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="card soft">
+    <h3>نظام الاجتماعات</h3>
+    <ul>
+      <li>اجتماع أسبوعي قصير لا يزيد عن نصف ساعة، بجدول أعمال مكتوب.</li>
+      <li>محضر مختصر: الحاضرون، القرارات، المهام، الموعد القادم.</li>
+      <li>كل مهمة لها مسؤول وموعد، ولا تُترك مهمة بلا اسم.</li>
+      <li>قرارات المشرف تُوثّق، لأنها المرجع عند الاختلاف.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h3>قائمة تحقق قبل التسليم</h3>
+    <ul class="checklist">
+      <li>اسم المسابقة والجهة المنظمة مكتوبان بشكل صحيح.</li>
+      <li>اسم المدرسة كامل وبكتابة واحدة موحدة.</li>
+      <li>أسماء الطلاب وصفوفهم مطابقة للبيانات الرسمية.</li>
+      <li>اسم المشرفة مكتوب بشكل صحيح.</li>
+      <li>الأرقام الرسمية موحدة في كل المواد.</li>
+      <li>لا يوجد سؤال ولا تدريب في أي مادة.</li>
+      <li>لا توجد خانة فارغة أو سطر توقيع أو ملاحظة داخلية.</li>
+      <li>كل المواد مطبوعة على A4 وبالألوان.</li>
+      <li>كل ملف له نسخة PDF ونسخة قابلة للتعديل.</li>
+      <li>الملفات مسماة بأسماء واضحة بلا أرقام إصدارات.</li>
+      <li>نسخة إلكترونية محفوظة في مكانين.</li>
+      <li>الموقع مفتوح ومختبر على الهاتف والحاسب.</li>
+    </ul>
+  </div>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>جماعة مناهضة التدخين والمخدرات</h4>
+        <p>مدرسة الشهيد عبدالمنعم رياض الثانوية العسكرية بنين — إدارة قنا التعليمية — مديرية التربية والتعليم بقنا.</p>
+      </div>
+      <div>
+        <h4>أرقام رسمية</h4>
+        <p>16023 — صندوق مكافحة وعلاج الإدمان والتعاطي<br>15363 — الإدارة العامة لمكافحة المخدرات<br>122 — شرطة النجدة<br>123 — الإسعاف</p>
+      </div>
+      <div>
+        <h4>المشاركة</h4>
+        <p>مسابقة جماعة مناهضة التدخين والمخدرات النموذجية — العام الدراسي ٢٠٢٦ / ٢٠٢٧.</p>
+      </div>
+    </div>
+    <p style="margin-top:1.6rem;opacity:.8">هذا الموقع أُعد لأغراض توعوية تعليمية داخل المسابقة المدرسية، ولا يُغني عن استشارة مختص في الحالات الصحية والنفسية.</p>
+  </div>
 </footer>
 <script>
-function show(i,btn){
-  document.querySelectorAll('section').forEach(function(s,j){s.classList.toggle('active',i===j)});
-  document.querySelectorAll('nav button').forEach(function(b){b.classList.remove('active')});
-  btn.classList.add('active');
-  window.scrollTo({top:0,behavior:'smooth'});
-}
+(function () {
+  "use strict";
+
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".tab-btn"));
+  var panels = Array.prototype.slice.call(document.querySelectorAll(".panel"));
+
+  function activate(id, pushState) {
+    tabs.forEach(function (btn) {
+      var on = btn.getAttribute("data-tab") === id;
+      btn.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    panels.forEach(function (p) {
+      p.classList.toggle("is-active", p.id === "panel-" + id);
+    });
+    var active = document.getElementById("panel-" + id);
+    if (active) {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+    if (pushState && history.replaceState) {
+      history.replaceState(null, "", "#" + id);
+    }
+  }
+
+  tabs.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      activate(btn.getAttribute("data-tab"), true);
+    });
+    btn.addEventListener("keydown", function (e) {
+      var i = tabs.indexOf(btn);
+      var next = null;
+      if (e.key === "ArrowLeft") { next = tabs[(i + 1) % tabs.length]; }
+      if (e.key === "ArrowRight") { next = tabs[(i - 1 + tabs.length) % tabs.length]; }
+      if (e.key === "Home") { next = tabs[0]; }
+      if (e.key === "End") { next = tabs[tabs.length - 1]; }
+      if (next) {
+        e.preventDefault();
+        next.focus();
+        activate(next.getAttribute("data-tab"), true);
+      }
+    });
+  });
+
+  var initial = (location.hash || "").replace("#", "");
+  if (initial && document.getElementById("panel-" + initial)) {
+    activate(initial, false);
+  }
+
+  var accButtons = Array.prototype.slice.call(document.querySelectorAll(".acc-btn"));
+  accButtons.forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var expanded = btn.getAttribute("aria-expanded") === "true";
+      var panel = document.getElementById(btn.getAttribute("aria-controls"));
+      btn.setAttribute("aria-expanded", expanded ? "false" : "true");
+      if (panel) {
+        panel.classList.toggle("is-open", !expanded);
+      }
+    });
+  });
+
+  document.addEventListener("keydown", function (e) {
+    if (e.key === "Escape") {
+      accButtons.forEach(function (btn) {
+        var panel = document.getElementById(btn.getAttribute("aria-controls"));
+        btn.setAttribute("aria-expanded", "false");
+        if (panel) { panel.classList.remove("is-open"); }
+      });
+    }
+  });
+
+  var links = Array.prototype.slice.call(document.querySelectorAll('a[href^="#"]'));
+  links.forEach(function (link) {
+    link.addEventListener("click", function (e) {
+      var target = link.getAttribute("href").replace("#", "");
+      if (document.getElementById("panel-" + target)) {
+        e.preventDefault();
+        activate(target, true);
+      }
+    });
+  });
+})();
 </script>
 </body>
 </html>
